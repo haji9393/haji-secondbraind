@@ -602,3 +602,19 @@ CV mẫu để so: NAB (ATS 1 cột) cho format, BillEase 17/11/2026 cho giọng
 - Thay đổi: phần Insider mở bằng đoạn phạm vi (70+ tổ chức, mạng 13 thị trường, Viettel 5M subscribers); mỗi nhóm mở bằng 1 bullet bức tranh lớn rồi mới tới ví dụ; 2 trang, 1045 từ.
 - Bản local: exports/career/shopback-ats-v3.docx.
 - Chưa chạy 2 vòng phản biện. v1 (1CidXz...) và v2 (1_R-t4...) vẫn còn trên Drive, chờ Haji quyết xoá.
+
+## CV ATS v4 (28/11/2026 21:25)
+- Cùng file Drive với v3 (1Edq-HrUrTH-bfTkuXHIdRAS7ohSVXSzj), đổi tên ATS v4. Bản local: exports/career/shopback-ats-v4.docx. 856 từ (v3: 1045).
+- Phản hồi Haji về v3: dài dòng; Highlights không nên chứa ví dụ client (Sacombank, TP Bank, SonKim); đoạn scope dưới Insider trùng với Summary.
+- Sửa: chia vai từng phần. Summary = định vị và cách làm, không lặp số. Highlights = 4 bằng chứng tầm lớn không tên client (Scale, Impact, Across markets, Platforms). Scope Insider = 2 câu dữ kiện (portfolio, Viettel, trách nhiệm doanh thu và gia hạn). Ví dụ client chỉ nằm trong phần kinh nghiệm. Gọt mọi bullet.
+- Bài học: mỗi phần CV phải có một vai riêng; ví dụ client không đưa lên Highlights; Summary không nhắc lại số đã có ở Highlights hay scope.
+- Chưa chạy 2 vòng phản biện.
+
+## CV ATS v5 | 28/11/2026 | Chờ Haji duyệt
+
+- Bản nền: DOCX Claude Haji gửi. Headline Haji chốt: `CRM & LOYALTY | TURNING RELATIONSHIPS INTO RECURRING REVENUE`.
+- Giữ ROI trung bình 4-6x và các ví dụ Sacombank, TP Bank, SonKim. Bỏ hai mức đỉnh 18x/50x. Tools ghi riêng hiểu sâu nền tảng, migration và công cụ đã làm việc cùng. Giữ Salesforce tại VinWonders, Klaviyo tại Printerval, và không gắn client vào migration CleverTap. Bullet AI nêu phân tích, báo cáo, brief và review nội dung.
+- Viettel chuyển về dòng quy mô trong Highlights. Dashboard MBS giữ mục đích sử dụng, bỏ số cấu phần theo Red List.
+- [CV ATS v5 trên Drive](https://drive.google.com/file/d/1FMv9Jglt5BbhNEFPk9ZiW_zq0w-K1bLO/view) · [DOCX một cột](<exports/career/CV_Phuong Hoang_Apply for ShopBack (ATS).docx>). Đã trích xuất và kiểm đúng thứ tự đọc. Chưa xác nhận phân trang trên bản v5 cuối. Chờ Haji duyệt trước khi nộp portal. Hạn tuyển chưa xác nhận.
+
+- Highlights trên cùng CV ATS v5 ưu tiên bốn điểm có bằng chứng: dẫn nhiều phòng ban về doanh thu client, ROI trung bình 4-6x, playbook được dùng lại ngoài Việt Nam trong mạng 13 thị trường và triển khai trực tiếp ở quy mô 5M active subscribers. Ví dụ theo client nằm ở Experience. Đã đọc lại nội dung trên Drive.

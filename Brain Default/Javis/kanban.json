@@ -12,7 +12,7 @@
       "capability": "research",
       "execution_mode": "full",
       "priority": 2,
-      "status": "done",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -28,7 +28,7 @@
       "current_run_id": "",
       "result": "Mình đã rà lại [hồ sơ ShopBack](projects/career/co-hoi/shopback-regional-crm-manager-efc922d8.md) theo đúng lỗi nghiệm thu nêu ra. Bản sửa lần trước đã có, gồm mục \"Phạm vi bằng chứng của thư 05/11\", Capability lấy căn cứ từ JD và lịch sử hồ sơ có ghi lần sửa. Nhưng còn hai chỗ vẫn ngầm gắn thư với vị trí này, mình đã sửa thêm:\n\n- **Điều kiện loại số 1:** câu cũ là \"đơn vào `efc922d8` và không có người giới thiệu thì nộp lại gần như chắc lặp kết quả\". Câu đó coi đơn vào `efc922d8` là đơn đã bị dừng. Giờ điều kiện ghi rõ phải xác nhận được đơn đó đã bị dừng, tức thư 05/11 thuộc đơn này hoặc Lever ghi trạng thái dừng. Nếu chỉ biết đơn vào `efc922d8` thì chưa đủ để loại.\n- **Câu hỏi số 4 cần bạn chốt:** câu cũ hỏi có ghi \"từ chối 05/11\" vào đơn này không. Giờ câu hỏi là trong tháng 10 và 11 bạn có nộp đơn ShopBack nào khác không. Chỉ khi chắc chỉ có một đơn, hoặc email xác nhận Lever khớp mã tin, mới ghi \"dừng 05/11\" vào ô kết quả. Trước đó ô này vẫn để \"?\".\n\nMình thêm một dòng vào lịch sử hồ sơ để ghi lần rà này. Nội dung bước 1 không đổi.\n\n**Kết luận vẫn như cũ:** Capability 6/10, Direction 6,5/10, nên xác minh thêm, ưu tiên thấp và chưa lập brief. Nếu tiếp cận lại thì chỉ qua người giới thiệu nội bộ, không nộp lại trên Lever. Mình không liên hệ ai và không nộp hồ sơ. Bản sao lưu trước lần sửa này nằm ở `/tmp/shopback_backup_v3.md`.\n\n**Bạn cần chốt:**\n1. Mã tin ghi trong email xác nhận Lever tháng 10.\n2. Bạn có người quen ở ShopBack không.\n3. Trong tháng 10 và 11 bạn có nộp đơn ShopBack nào khác không.\n\nCả ba việc này để sau buổi phỏng vấn NAB ngày 26/11.",
       "created_at": 1795616128.389302,
-      "updated_at": 1795617158.499891,
+      "updated_at": 1795876359.0650291,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -96,6 +96,10 @@
         {
           "ts": "2026-11-25 21:32",
           "msg": "done"
+        },
+        {
+          "ts": "2026-11-28 21:32",
+          "msg": "done -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -1058,5 +1062,5 @@
       ]
     }
   ],
-  "updated": 1795833868.7105632
+  "updated": 1795876359.078223
 }

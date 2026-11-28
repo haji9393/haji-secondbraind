@@ -37,7 +37,7 @@ Lịch sử còn ghi AIA Vietnam (Senior Manager, Customer Solutions & Business 
 
 | Công ty | Vị trí | Trạng thái | Việc tiếp theo | Mốc |
 |---|---|---|---|---|
-| ShopBack | Lifecycle Marketing Manager, Regional CRM, TP.HCM | Kiểm 27/11: Lever còn hiển thị JD và form mã `efc922d8`, bản ghi tạo 18/09. Đơn tháng 10 chưa rõ mã. Thư 05/11 thiếu vị trí, mã và lý do. | Theo có điều kiện, Capability 8 / Direction 7. Brief v5 chờ duyệt. CV v1.2 theo brief v4 đã nghiệm thu ở lượt trước, vẫn chờ Haji duyệt và chưa gửi. Đối chiếu biên nhận, chốt v5 rồi quyết định kênh và xác minh suất. [Hồ sơ ShopBack](projects/career/co-hoi/shopback-regional-crm-manager-efc922d8.md) | 18:00 ICT ngày 28/11 (mốc nội bộ). Hạn tuyển chưa xác nhận. [Nghiên cứu](projects/career/research/shopback-efc922d8-2026-11-27.md) |
+| ShopBack | Lifecycle Marketing Manager, Regional CRM, TP.HCM | Kiểm 27/11: Lever còn hiển thị JD và form mã `efc922d8`, bản ghi tạo 18/09. Đơn tháng 10 chưa rõ mã. Thư 05/11 thiếu vị trí, mã và lý do. | Theo có điều kiện, Capability 8 / Direction 7. [CV ATS v5](https://drive.google.com/file/d/1FMv9Jglt5BbhNEFPk9ZiW_zq0w-K1bLO/view) theo bản nền Claude, chờ Haji duyệt trước khi nộp portal. [Hồ sơ ShopBack](projects/career/co-hoi/shopback-regional-crm-manager-efc922d8.md) | Hạn tuyển chưa xác nhận. [Nghiên cứu](projects/career/research/shopback-efc922d8-2026-11-27.md) |
 
 ## Cơ hội chờ duyệt trước khi nộp
 
