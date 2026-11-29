@@ -1,0 +1,63 @@
+PHUONG HOANG
+CRM & LOYALTY | TURNING RELATIONSHIPS INTO RECURRING REVENUE
++84 81 222 6707 | hoangphuong9393@gmail.com | linkedin.com/in/haji9393 | Ho Chi Minh City, Vietnam
+SUMMARY
+CRM and lifecycle professional with an 11-year career, including 7 years building lifecycle programs for consumer apps in Vietnam, Laos and Myanmar, from banks and e-wallets to retail, travel and loyalty brands. Owns the full loop: segmentation and journey strategy, hands-on builds across 9 owned channels, then cohort reviews and experiments that decide what scales. Programs averaged 4-6x return on investment, and playbooks built in Vietnam were reused in other regions. Now looking to own a regional CRM roadmap in-house and grow a team that runs it.
+HIGHLIGHTS
+	•	Scale: 3 markets, 11 industries, 9 owned channels; largest program at 5 million active subscribers
+	•	4-6x average program ROI, with peaks of 18x and 50x in aviation and travel
+	•	Sacombank: 45% of app users joined a gamified program; app MAU rose 35% versus the period before it
+	•	TP Bank: customers onboarded with cross-sell were 68% more likely to use 2+ digital banking products
+	•	SonKim Fashion: email conversion rose from 2.4% to over 3.0% after segment-level A/B tests
+EXPERIENCE
+INSIDER ONE
+Global CDP and customer engagement platform, Gartner Magic Quadrant Leader 5 years running
+Customer Success Lead | 06/2022 - 06/2026
+Promoted from Customer Success Manager | 01/2019 - 05/2022
+Owned CRM and lifecycle strategy and hands-on delivery for a portfolio of 70+ organizations (25+ enterprise) across Vietnam, Laos and Myanmar, within Insider One's 13-market network of shared playbooks. Worked inside each organization's Marketing, Product, Tech, Data and Compliance teams: set lifecycle priorities with leadership sponsors, then built, measured and optimized journeys against engagement and revenue KPIs.
+Lifecycle strategy and segmentation
+	•	Built lifecycle models from first use to repeat use: RFM, value, behavior, lifecycle-stage and product-holding segments, with always-on journeys for activation, cross-sell, win-back and reactivation.
+	•	Sacombank: owned the 4-tier segmentation (350,000+ records) for a gamified program; 45% of app users joined, MAU rose 35%, and players made 65% more digital transactions than non-players.
+	•	Taptap: designed post-install journeys using loyalty points and voucher redemption to give members a reason to return.
+	•	Vinpearl & VinWonders: set yearly OKRs with digital and operations teams; Pearl Members grew 55%, contributing to at least 8-15x ROI within 3 years.
+Campaign orchestration and cross-sell
+	•	Designed and launched campaigns across app and web push, in-app, email, SMS, Zalo ZNS and Mini App, WhatsApp, Viber and on-site, matching each channel to the lifecycle stage with trigger, segment and frequency rules to get more conversions from the same budget.
+	•	TP Bank: built cross-sell into onboarding; customers onboarded this way were 68% more likely to use 2+ digital banking products than standard card openers.
+	•	CellphoneS: rebuilt declining web push into purchase-cycle journeys in 4 months; engagement rose from 74% to 86% and channel revenue doubled.
+	•	Wavemoney, U-money, VETC, FPT Shop: built top-up, merchant payment, QR and installment journeys that move users from first use to regular payment.
+	•	Viettel Telecom: supported the largest program in the portfolio: 5 million active subscribers, 100M+ push messages a month at 15-20 segmented sends a day.
+Experimentation and performance reviews
+	•	Set baselines, control groups and A/B tests to read incremental uplift, then ran weekly funnel and cohort reviews with marketing teams to decide which tactics scale and where the next budget goes.
+	•	SonKim Fashion: built the email channel from zero; segment-level A/B tests lifted conversion from 2.4% to over 3.0%.
+	•	MB Securities: designed and built the CEO dashboard (5 lifecycle stages x 7 product lines) the CEO used to reset KPI targets and focus resources.
+	•	Generali: mapped the lead journey with Marketing, IT and Compliance, among the first in its market; contributing to 180% more direct leads and a 78% qualified lead rate.
+Multi-market playbooks, data and CRM tooling
+	•	Turned patterns across 70+ organizations into journey playbooks, while designing specific scenarios for each business; a playbook built in Vietnam was adopted by other regions and recognized by headquarters.
+	•	Wavemoney, U-money, Unitel: built a pre-approved content framework so teams in Myanmar and Laos wrote on-brand copy and scaled campaigns on their own.
+	•	Bamboo Airways: built the master data framework and aligned data ownership across Marketing, IT and Data; setup time fell by about 40% and live automation scenarios grew from 7 to 20+ in 2 months.
+	•	Led migrations to Insider One from CleverTap, Salesforce (VinWonders) and Klaviyo (Printerval), mapping events, audiences and journeys between platforms.
+	•	Partnered with Product: identified needs shared across many brands, built the business cases and persuaded global product to build high-impact features for the Vietnam market.
+Stakeholder influence and team capability
+	•	Advised leadership sponsors in SteerCo reviews, strategy before execution, and aligned 10+ stakeholders per program on one lifecycle plan.
+	•	Vietnam Airlines: led adoption of the airline's first marketing automation channels on the path to personalization at scale, starting with a 50-person customer journey workshop.
+	•	Led 3 senior Customer Success Managers, one promoted to Enterprise Customer Success; onboarded and mentored new hires against team competencies.
+	•	Trained 300+ people from director to frontline, including 12-18 "Journey Makers" at MB Securities who went on to run the program themselves.
+	•	Championed 3 operating model changes for the Vietnam market and led by example; moved recurring analysis and reporting into AI-assisted workflows so team time goes to judgment and decisions.
+Named 3rd Shareholder at Insider One Vietnam in 2022 for sustained performance.
+Portfolio: Banking, insurance & fintech: Sacombank, TP Bank, MB Securities, Generali, Wavemoney, U-money, VETC. Retail & e-commerce: FPT Shop, CellphoneS, SonKim Fashion, Printerval. Travel & loyalty: Vietnam Airlines, Bamboo Airways, Vinpearl, VinWonders, Taptap. Telecom & logistics: Viettel, Unitel, Ahamove, GHN.
+DIGITAL AGENCIES | IDM, Alpha Leapers, Climax Interactive, Biz-Eyes
+Senior Project Management Specialist | 09/2015 - 12/2018
+	•	Delivered 15+ digital projects for Vinamilk, Prudential, Novaland, Honda and Lazada.
+	•	Co-built Vietnam Airlines' first online booking website and worked on search engine optimization for the airline.
+SKILLS
+Lifecycle & CRM: RFM and value segmentation, lifecycle journeys, cross-sell and next best offer, win-back and reactivation, loyalty and rewards mechanics, gamification, vouchers, personalization
+Experimentation & analytics: A/B tests, control groups and incrementality, cohort and funnel analysis, performance reviews, ROI tracking
+Leadership: Cross-functional alignment, SteerCo advisory, playbooks, content frameworks, mentoring and training
+TOOLS
+Engagement & CDP: Insider One (ranked above Braze, CleverTap and Iterable on the G2 Mobile Marketing Grid), CleverTap, MoEngage, Salesforce, Klaviyo, Netcore, HubSpot
+Analytics & reporting: GA4, GTM, Looker Studio, Excel (Pivot Tables), Power BI (reporting)
+AI & delivery: Claude, ChatGPT, Jira, Lark
+EDUCATION & LANGUAGES
+University of Finance & Marketing | BA in Brand Management | 2011 - 2015
+Talent Connect Plus | Data-Led Leadership (TCP-DML) | 2025
+Languages: Vietnamese (native), English (full professional proficiency)

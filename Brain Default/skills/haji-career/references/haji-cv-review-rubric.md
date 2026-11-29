@@ -20,6 +20,8 @@ Nhận xét không chỉ ra được cơ sở thì bị loại. Không chấm qu
 
 ## 2. Hai vòng, hai loại lỗi
 
+**Thứ tự chấm:** lỗi chiến lược trước (đọc ra sai bài toán, sai chân dung, ghi khoảng trống khi có việc tương đương), rồi thực thi (vai từng khối, ý lặp, Summary không có bằng chứng, tên client trong Highlights), rồi câu chữ, Red List cuối cùng. Thấy lỗi chiến lược thì dừng chấm câu chữ, trả CHỜ CHỐT BRIEF.
+
 ### Vòng 1, người đọc tuyển dụng (Người phản biện độc lập)
 Đọc CV trên Drive TRƯỚC khi mở brief, rồi viết lại trong 3 câu: Haji làm gì, ở tầm nào, mạnh nhất ở đâu. Sau đó mới so với luận điểm và Tiêu chí đạt của brief.
 - Người đọc có kể lại đúng bản chất việc Haji làm không, hay đọc ra một vai khác (account manager, vendor, specialist)?
@@ -55,7 +57,14 @@ pass=true khi không còn lỗi Chặn. Lỗi sai định vị lặp lại sau m
 - Để "7 years" đứng đầu thay vì 11 năm digital; gắn tăng trưởng 4.3x của Insider như sales target cá nhân (Zalo, 27/11/2026).
 - Trộn kết quả người dùng cuối (Sacombank, SonKim, CellphoneS) với kết quả account SaaS (Freestar).
 - Đổi hình, màu, font của mẫu đã chốt.
+- Highlights nêu tên client (Sacombank, TP Bank...) thay vì tầm danh mục; ca cụ thể thuộc Experience (ShopBack, 28/11/2026).
+- Ý lặp giữa các khối, Summary trùng câu mở Scope hay Highlights (ShopBack, 28/11/2026).
+- Khi được góp "dài dòng", cắt mệnh đề mục đích hoặc bằng chứng thay vì bỏ ý lặp (ShopBack, 28/11/2026).
+- Summary khẳng định điều không có bullet nào chứng minh (29/11/2026).
+- Ghi thành khoảng trống một việc Haji đã làm cùng bản chất hoặc cùng framework chỉ vì JD gọi tên khác (29/11/2026).
+- Áp luật "không dùng công thức summary" của cấp Head cho vị trí Manager (29/11/2026).
+- Vai in-house (Home Credit, 29/11/2026): động từ "coordinated", "worked with" làm hiring manager nghi ứng viên không tự quyết và không sở hữu kết quả. Coach recruiter bắt được, tầng Chiến lược bỏ sót. Vòng 1 phải soát từng động từ đúng tầm quyền thật (led, owned, designed khi có bằng chứng), không hạ cũng không thổi (vd không viết "owned media allocation" khi Haji không mua media).
 
 ## 5. CV mẫu đã đạt
 
-BillEase, NAB, GBIA, WinCommerce WinX (Haji xác nhận 26/11/2026). Dùng để so tầm và giọng, không chép nguyên câu.
+BillEase, NAB, GBIA, WinCommerce WinX (Haji xác nhận 26/11/2026). Mẫu ATS 1 cột: CV ShopBack bản Claude, `projects/career/mau-cv/mau-ats-crm-shopback-claude.txt` (Highlights còn tên client, không lấy phần đó làm mẫu). Dùng để so tầm và giọng, không chép nguyên câu.

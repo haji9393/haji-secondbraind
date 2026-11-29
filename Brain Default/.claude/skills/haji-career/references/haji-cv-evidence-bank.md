@@ -59,7 +59,7 @@ Ký hiệu: ✅ Haji đã xác nhận · 📄 đã dùng trong CV nộp, nên x�
 - ✅ Team: 3 Customer Success Managers (mỗi người 5-7 năm kinh nghiệm), 1 người lên Enterprise Customer Success; 4 năm làm Lead. Ngoài 3 người trực tiếp, Haji dẫn công việc phức tạp qua nhiều phòng ban và cấp bậc: thể hiện rõ quy mô dẫn dắt này.
 - ✅ Influenced 10+ stakeholders mỗi chương trình (dùng được).
 - ✅ 3 lần thay đổi operating model: Haji là người champion cho thị trường Việt Nam và lead by example. Không viết như người ra quyết định. Trusted advisor cho global Learning & Development.
-- ✅ 3rd Shareholder Insider One Vietnam (2022). Chỉ 1 lần, cuối khối Insider One, không đưa vào At a Glance, không nêu giá trị cổ phần. Được dùng chữ "Pioneered" ở dòng này.
+- ✅ 3rd Shareholder Insider One Vietnam (2022). Chỉ 1 lần, cuối khối Insider One, không đưa vào At a Glance, không nêu giá trị cổ phần. Được dùng chữ "Pioneered" ở dòng này. Có ESOP nhưng Haji xem như danh hiệu: được bỏ khi CV cần chỗ (Haji xác nhận 29/11/2026, CV Home Credit đã bỏ).
 - ✅ AI trên CV: viết bằng tư duy và cách làm (tìm phần việc lặp lại để workflow hoặc AI gánh, dành thời gian của người cho phân tích, phán đoán và khách hàng). Ví dụ "chu kỳ báo cáo tháng 4 ngày → 1 ngày" chỉ dùng khi phỏng vấn.
 - ✅ 9 kênh: Email, App Push, Web Push, SMS, In-App, Onsite, Zalo ZNS (+Mini App), WhatsApp, Viber.
 - ✅ 11 ngành. ✅ Hơn 5 năm làm với client Financial Services.
@@ -122,7 +122,8 @@ Ký hiệu: ✅ Haji đã xác nhận · 📄 đã dùng trong CV nộp, nên x�
 - ✅ Tracking: GA4/UTM, GTM/pixels (KHÔNG Conversions API, offline conversions). Consent viết là opt-in thiết kế trong journey + review Security/Audit/Compliance, không nêu tên luật.
 - ✅ Đọc được SQL query và cohort definition đủ để phát hiện lỗi và quyết định tối ưu (không ghi SQL là skill).
 - ✅ ROI projection và ROI tracker trên Excel với team Marketing/CRM (CellphoneS, Vinpearl, SonKim), không phải với Finance. Có decision log và version control cho chương trình.
-- ✅ Tools dùng được: HubSpot, MoEngage, Excel (Pivot), Power BI (reporting, không setup).
+- ✅ Tools dùng được: HubSpot, MoEngage, Excel (Pivot), Power BI (reporting, dashboard design). Dashboard CEO MBS dựng bằng Power BI: Haji làm brief, chiến lược và điều phối thực thi, team BI của client dựng. Viết "designed ... and led its build with the client's BI team", không viết "built" hay "setup" (Haji xác nhận 29/11/2026).
+- ✅ LTV: Haji có dùng LTV để chọn phân khúc và ưu đãi ưu tiên. Chỉ viết định tính, không kèm số hay công thức (Haji xác nhận 29/11/2026).
 - ✅ Đo hiệu quả tăng thêm: thiết lập baseline và nhóm holdout không nhận chiến dịch phù hợp, dùng doanh thu hoặc chuyển đổi tăng thêm so với nhóm đối chứng. Cùng đội Marketing/CRM lập dự báo và theo dõi ROI, đọc theo phễu và cohort hằng tuần để đề xuất phân bổ ngân sách. Nguồn: CV Billease, MoMo, STERRY và Galaxy Joy, Haji xác nhận 25/11/2026.
 - ✅ Giao dịch và dùng thêm sản phẩm: dùng dữ liệu hành vi và giao dịch để gợi ý sản phẩm B khi khách đang dùng A; phân khúc theo sản phẩm đang dùng, giá trị, hành vi và vòng đời. Tách luồng khách chưa từng giao dịch, khách ngừng hoạt động và khách có cơ hội dùng thêm sản phẩm; thiết kế từ lần đăng nhập đầu đến giao dịch đầu tiên và sử dụng thường xuyên. Nguồn: CV Billease và MoMo, Haji xác nhận 25/11/2026.
 
@@ -195,7 +196,7 @@ Ký hiệu: ✅ Haji đã xác nhận · 📄 đã dùng trong CV nộp, nên x�
 - "Operations team had blocked an earlier attempt by another vendor" (ACB).
 - "Adopted by a securities firm's CEO as the standing quarterly review instrument".
 - Mọi con số trong dashboard MBS; tỷ lệ chuyển kênh BFSI; Nghị định 13/2023 như năng lực; tên luật bảo vệ dữ liệu.
-- CLV; số giảm chi phí truyền thông; CellphoneS đào tạo store team.
+- Số LTV/CLV hay công thức CLV; số giảm chi phí truyền thông; CellphoneS đào tạo store team.
 - SQL, Python, Power BI (setup) trong skills; RAID nếu không có bằng chứng.
 - "Agent workflows" khi mô tả công việc AI.
 - Chữ "competitor" khi so Insider One với Braze/CleverTap/Iterable.
