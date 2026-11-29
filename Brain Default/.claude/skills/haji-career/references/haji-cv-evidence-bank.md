@@ -40,7 +40,7 @@ Ký hiệu: ✅ Haji đã xác nhận · 📄 đã dùng trong CV nộp, nên x�
 
 ## C. Khối Consultant (chọn theo lane)
 
-- ✅ Golf House Vietnam (General Manager, engagement theo dự án 3 tháng): chuyển trung tâm đào tạo golf truyền thống thành hệ sinh thái golf-tech 5 đơn vị dịch vụ; business plan, process standards, staff KPIs, CRM, web và app; 3-tier B2B offer. **Với mỗi CV mới, hỏi Haji có nêu tên Golf House không.**
+- ✅ Golf House Vietnam (General Manager, engagement theo dự án 3 tháng, 07/2026 - 09/2026, Haji xác nhận 29/11/2026): chuyển trung tâm đào tạo golf truyền thống thành hệ sinh thái golf-tech 5 đơn vị dịch vụ; business plan, process standards, staff KPIs, CRM, web và app; 3-tier B2B offer. **Với mỗi CV mới, hỏi Haji có nêu tên Golf House không.**
 - 📄 Xuan Truong Group, RHH Global: advise on CRM, marketing automation and AI adoption, từ readiness assessment, roadmap đến training và AI governance. Không viết như 1 client duy nhất. ✅ Haji vừa tư vấn vừa trực tiếp triển khai phần AI. Không dùng cụm "agent workflows" trên CV.
 - ✅ Vietnam Legends Tour (Staysure Legends Tour, European Tour Group): quy trình và hệ thống quản lý giải 6 cấu phần; mô hình quản trị 6 tiểu ban; tiered sponsor benefits; maximize within allocated budget; sponsorship proposal. Dùng khi JD có governance, operating model, stakeholder.
 - ✅ Vietnam Legends Tour: trực tiếp đàm phán gói tài trợ và quyền lợi với nhà tài trợ, đối tác trong ngân sách được phân bổ. Nguồn: CV MoMo và WinX, Haji xác nhận 25/11/2026.
@@ -222,3 +222,10 @@ Nguồn: chat TNEX Customer Growth trên claude.ai, 11/2026. Đây là chuẩn �
 - Summary TNEX dùng "5+ years with financial services" (khớp D). TNEX bỏ khối Consultant, ráp từ bản nền MoMo + Billease.
 
 Headline Haji đã từ chối ở TNEX (đừng đề xuất lại kiểu này): "Customer Growth & Lifecycle | More products per customer, more value per relationship"; "Customer Growth | Growing wallet share across the financial journey"; "CUSTOMER GROWTH | MORE OF EACH CUSTOMER'S FINANCES IN ONE APP"; "CUSTOMER GROWTH | WHEN THE SECOND PRODUCT COMES EASILY"; "CUSTOMER GROWTH & LIFECYCLE | ACTIVE USERS WHO STAY AND USE MORE". Lý do chung: vế vision mô tả sản phẩm hoặc khách của nhà tuyển dụng, có nhịp khẩu hiệu hoặc hình ảnh, không mang doanh thu hay giá trị.
+
+## Xác nhận của Haji 29/11/2026 (CV Home Credit)
+- Insider: Haji trực tiếp lead đội onboarding và đội renewal của Insider (hai đội khác nhau, theo từng giai đoạn account). KHÔNG direct lead Sales, chỉ phối hợp. Không viết "led Insider's sales...".
+- LTV: dùng LTV làm lăng kính phân khúc chiến lược để tối ưu và tối đa giá trị từng segment. Chỉ viết định tính, không có công thức hay số CLV.
+- SteerCo: "Led SteerCo strategy reviews with leadership sponsors" là đúng tầm.
+- MBS CEO dashboard dựng bằng Power BI: Haji làm brief, chiến lược và thực thi, team BI của client dựng theo.
+- 3rd Shareholder là ESOP, coi như danh hiệu, có thể bỏ khỏi CV.

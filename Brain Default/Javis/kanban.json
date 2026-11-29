@@ -112,7 +112,7 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "done",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -128,7 +128,7 @@
       "current_run_id": "",
       "result": "=> Theo có điều kiện. Capability 7/10, Direction 7,5/10. Điều kiện vẫn như lượt trước: bạn chốt lại brief rồi mình mới làm v3. Next: bạn trả lời 6 câu cuối bài, sau đó mình sao chép deck sang bản v3 mới. Bản v2 giữ nguyên.\n\n**CẦN CHỐT LẠI BRIEF**\n\n**Góc định vị đề xuất (giữ như lượt trước).** Bạn làm business cho một nền tảng đa sản phẩm, ở thị trường thường dùng sản phẩm mới đầu tiên. Bạn đọc xem từng ngành cần gì, biến nhu cầu chung thành sản phẩm hoặc tính năng mới, đưa sản phẩm đó vào Việt Nam và chịu trách nhiệm cuối ở tái ký. Chức danh vẫn ghi đúng là Customer Success Lead. Mỗi khối mở bằng một sản phẩm, tên khách hàng đứng bên dưới làm bằng chứng. Smart Recommendation chỉ viết định tính. Con số 2 lên 40+ ghi rõ là danh mục toàn cầu của Insider.\n\n**Khác v2 ở 3 điểm:**\n1. Cách xếp: v2 xếp theo client và chiến dịch, v3 xếp theo sản phẩm.\n2. Số dẫn: v3 ghi rõ số đó của ai. 40+ là danh mục toàn cầu, 4,3x là ARR của Insider Việt Nam, renewal là trên tài khoản doanh nghiệp. Số của client chỉ giữ 1-2 cái.\n3. Giọng văn và bố cục: bỏ khung Mandate/Approach/Impact và đổi mẫu trình bày. Ba CV gốc đang dùng cùng một mẫu.\n\n**Nguồn mình đã mở lại trong lượt này và điều rút ra từ mỗi nguồn** (chữ trong ngoặc kép là nguyên văn):\n\n| Nguồn | Nguyên văn | Điều rút ra |\n|---|---|---|\n| `haji-job-targeting.md` mục 1 | Đích là \"Head of Customer Experience / Head of Digital Transformation\". Có 3 hướng nộp: CS, Transformation, CRM | Chưa có hướng Platform, nên vai Zalo là lane mới cần bạn duyệt |\n| `haji-job-targeting.md` mục 2 và mục 3 bước 5 | \"Head / Director / Senior Manager in-house → referral trước\". Bảng nghĩa kép: \"growth / account ARR / nêu chủ thể\" | Vẫn ưu tiên referral. Số tăng trưởng nào cũng phải ghi chủ thể |\n| `haji-cv-builder.md` mục 4 | Chỉ có khung cho CS, CX, CRM, Transformation, BFSI | Không có khung Platform, nên v2 rơi về khung CS/CRM. Đây là gốc của lỗi \"hiểu sai bản chất công việc\" |\n| `haji-cv-builder.md` mục 1-3 | Bản nền \"MoMo User Growth & B2B2C\". Mandate/Approach/Impact là tuỳ chọn. Lane không phải CS thì headline không mở bằng \"Customer Success Lead\" | Bản nền MoMo kéo theo cách kể theo client. v3 bỏ được khung Mandate. Headline đã chốt vẫn hợp lệ |\n| `CV_Phuong Hoang_Apply for Zalo.pdf` (v1, 26/11) | \"The Vietnam business grew 4.3x while the platform expanded from 2 to 40+ products\". \"Mandate: accountable for adoption, value and renewal\". Dòng Zalo ZNS ghi \"deployed Zalo ZNS and Mini App\" | Câu ghép hai số dễ khiến người đọc hiểu 40+ là của Việt Nam. Mandate vẫn là giọng CS. Ngoài Smart Recommendation, chưa sản phẩm nào có tên |\n| `CV_..._MoMo Senior Manager (User Growth & B2B2C).pdf` (17/11) | \"Mandate: owned user growth and lifecycle results ... team of 3 senior Customer Success Managers\", \"06/2022\" | Zalo v1 chép đúng mẫu và bố cục của bản này |\n| `CV_..._Head of Merchant Partnership.pdf` (03/11) | \"Mandate: owned partner growth and retention ... team of 3 Customer Success Managers\", \"03/2022\" | Ba vai khác nhau dùng chung một khung, nên bạn thấy rập khuôn. Tháng lên Lead ghi lệch nhau giữa các bản |\n| `haji-cv-evidence-bank.md` mục B, C, D, E8, G | Mục B ghi Lead từ \"2022 - 06/2026\". Mục C: \"hỏi lại Haji có đưa tên Golf House\". Mục G1 còn để ngỏ dòng 3 CSM. Mục E8: \"often the first market\" | Mốc lên Lead tạm ghi theo năm. Golf House và dòng 3 CSM để bạn quyết |\n\nLượt này mình đã ghi bảng trích nguyên văn này và một dòng lịch sử vào [hồ sơ cơ hội Zalo](projects/career/co-hoi/zalo-head-of-business-open-platform.md). [Tiến độ ứng tuyển](projects/career/tien-do-ung-tuyen.md) đã có dòng Zalo nên mình không thêm. Mình chưa tạo deck v3, chưa xuất PDF, chưa nộp gì.\n\n**Cần bạn chốt:**\n1. Bạn duyệt góc kể theo sản phẩm, hay muốn sửa?\n2. Ngoài Smart Recommendation và Zalo ZNS + Mini App, có 3-5 sản phẩm Insider nào bạn trực tiếp đưa tới doanh nghiệp Việt Nam? Ở mỗi sản phẩm bạn làm phần nào?\n3. Headline giữ `PLATFORM GROWTH & ECOSYSTEM LEADER | VALUE FOR MERCHANTS & USERS`, hay đổi sang `PLATFORM BUSINESS & ECOSYSTEM GROWTH | NEW PRODUCTS MERCHANTS ADOPT, USERS VALUE`?\n4. CV gửi Zalo có nêu tên Golf House không?\n5. Dòng dẫn đội 3 CSM đặt ở trang 1, trang 2, hay bỏ?\n6. Bạn lên Lead tháng 03 hay 06/2022? Nếu chưa chắc, mình ghi năm 2022.",
       "created_at": 1795679655.188909,
-      "updated_at": 1795680179.531446,
+      "updated_at": 1795939381.686492,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -205,6 +205,10 @@
         {
           "ts": "2026-11-26 15:02",
           "msg": "done"
+        },
+        {
+          "ts": "2026-11-29 15:03",
+          "msg": "done -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -1062,5 +1066,5 @@
       ]
     }
   ],
-  "updated": 1795876359.078223
+  "updated": 1795939381.7014852
 }

@@ -18,7 +18,7 @@ workflow: career-danh-gia-co-hoi
 
 Nguồn: JD Haji dán trong chat 29/11/2026. Chưa chạy bước nghiên cứu công ty, đội và lương; các ý về Home Credit dưới đây suy từ JD, cần kiểm khi có bàn giao nghiên cứu.
 
-**Lịch sử:** đã nộp Home Credit Vietnam vị trí CVM tháng 10/2026, kết quả chưa ghi ([lịch sử ứng tuyển](skills/haji-career/references/haji-job-targeting.md)). Cần Haji xác nhận đây là tin mới hay cùng tin cũ trước khi nộp lại.
+**Lịch sử:** Haji xác nhận 29/11/2026 chưa từng nộp vị trí này trước đó; bản CV làm từ 10/2026 không được gửi. Lần nộp đầu tiên là 29/11/2026 qua LinkedIn.
 
 ### 1. Góc nhìn tuyển dụng
 
@@ -79,7 +79,7 @@ Khoảng trống thật, không viết vào CV: chưa trực tiếp sở hữu P
 
 ### 8. Quyết định cần Haji duyệt
 
-1. **Tin này có phải tin đã nộp tháng 10/2026 không?** Nếu cùng tin, cân nhắc nộp qua referral thay vì portal.
+1. ~~Tin này có phải tin đã nộp tháng 10/2026 không?~~ Đã trả lời 29/11/2026: chưa nộp trước đó, đây là lần đầu.
 2. **Format:** đề xuất ATS 1 cột theo cấu trúc mẫu ShopBack bản Claude, lấy nội dung nền từ `CV_Phuong Hoang_Apply for Home Credit` (đã sửa Sacombank). Nếu nộp qua referral thì dùng bản 2 cột Slides.
 3. **Headline:** giữ phương án 1 hay đổi sang phương án 2.
 
@@ -87,7 +87,7 @@ Sau khi Haji duyệt, chạy [Career - Viết và phản biện hồ sơ](workfl
 
 
 ## CV v1 | 29/11/2026 | Tầng 2-4 xong, chờ Haji duyệt (điểm duyệt 2)
-- Haji duyệt chiến lược 29/11: "làm đi, vị trí này mới active lại / nộp qua linkedin nên t nghĩ làm bản ATS đi". Tin đăng là tin cũ mở lại, nộp qua LinkedIn, dạng ATS 1 cột.
+- Haji duyệt chiến lược 29/11: "làm đi, vị trí này mới active lại / nộp qua linkedin nên t nghĩ làm bản ATS đi". Nộp qua LinkedIn, dạng ATS 1 cột. (Đính chính 29/11: đây là lần nộp đầu, không phải nộp lại.)
 - Giả định: headline phương án 1 "CVM & LIFECYCLE | RIGHT CUSTOMER, RIGHT CHANNEL, RIGHT COST" (Haji chưa chọn).
 - Luồng: Trợ lý viết nháp -> GPT chuốt (codex) -> trả lại các ý GPT làm yếu (hands-on trong Summary, "save budget" thay "cut costs", câu Reviewed reports và CEO dashboard đã duyệt) -> Red List sạch, số khớp kho dữ kiện, 2 trang trong Word.
 - Đã bỏ câu "giữ 3 client bán lẻ lớn nhất" vì không có trong kho dữ kiện. Không có khối Consultant, không nhắc Golf House.
@@ -113,3 +113,9 @@ Sau khi Haji duyệt, chạy [Career - Viết và phản biện hồ sơ](workfl
 - SteerCo giữ nguyên (Haji xác nhận đúng).
 - Kiểm 2 trang bằng Google Docs (xuất PDF từ tmp-check-hc). Cùng link Drive.
 - Còn mở: khoảng 10/2026 đến nay chưa có dòng nào trên CV.
+
+## Nộp hồ sơ | 29/11/2026
+- Haji đã nộp CV v1.3 qua LinkedIn ngày 29/11/2026.
+- InMail cho job poster Khoa: đang chốt lời, giọng điềm tĩnh, không nhắc chuyện tin mở lại.
+- Đã gửi InMail cho Khoa (job poster) 29/11/2026. Bản cuối: báo vừa nộp qua LinkedIn, giới thiệu 7 năm CRM và lifecycle ở Insider One (ngân hàng, ví điện tử, trả góp), gần JD ở phần bán chéo và giữ chân khách hàng, kết bằng mong giữ kết nối. Không nhắc chuyện tin mở lại, không emoji.
+- Mốc theo dõi: khoảng 6/12/2026 nếu chưa có phản hồi.
