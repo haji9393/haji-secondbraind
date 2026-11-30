@@ -221,7 +221,7 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "cancelled",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "cancelled",
       "block_reason": "worker cancelled",
@@ -237,7 +237,7 @@
       "current_run_id": "",
       "result": "",
       "created_at": 1795683248.447606,
-      "updated_at": 1795785953.419402,
+      "updated_at": 1796045154.816254,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -321,6 +321,10 @@
         {
           "ts": "2026-11-27 20:25",
           "msg": "worker cancelled"
+        },
+        {
+          "ts": "2026-11-30 20:25",
+          "msg": "cancelled -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -333,7 +337,7 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "cancelled",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -349,7 +353,7 @@
       "current_run_id": "",
       "result": "",
       "created_at": 1795690007.166782,
-      "updated_at": 1795790276.5164301,
+      "updated_at": 1796049478.2265449,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -421,6 +425,10 @@
         {
           "ts": "2026-11-27 21:37",
           "msg": "blocked -> cancelled: operator cancel (chat): Haji yêu cầu huỷ"
+        },
+        {
+          "ts": "2026-11-30 21:37",
+          "msg": "cancelled -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -433,7 +441,7 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "cancelled",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -449,7 +457,7 @@
       "current_run_id": "",
       "result": "",
       "created_at": 1795690204.955848,
-      "updated_at": 1795790277.2096472,
+      "updated_at": 1796049478.2265449,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -529,6 +537,10 @@
         {
           "ts": "2026-11-27 21:37",
           "msg": "blocked -> cancelled: operator cancel (chat): Haji yêu cầu huỷ"
+        },
+        {
+          "ts": "2026-11-30 21:37",
+          "msg": "cancelled -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -541,7 +553,7 @@
       "capability": "files",
       "execution_mode": "full",
       "priority": 2,
-      "status": "cancelled",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -557,7 +569,7 @@
       "current_run_id": "",
       "result": "",
       "created_at": 1795780270.1536121,
-      "updated_at": 1795790156.113462,
+      "updated_at": 1796049358.137415,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -679,6 +691,10 @@
         {
           "ts": "2026-11-27 21:35",
           "msg": "blocked -> cancelled: operator cancel (chat): Haji yêu cầu huỷ để không tự chạy lại và sửa đè CV ShopBack"
+        },
+        {
+          "ts": "2026-11-30 21:35",
+          "msg": "cancelled -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -691,7 +707,7 @@
       "capability": "research",
       "execution_mode": "full",
       "priority": 2,
-      "status": "cancelled",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -707,7 +723,7 @@
       "current_run_id": "",
       "result": "",
       "created_at": 1795781151.221526,
-      "updated_at": 1795790157.06193,
+      "updated_at": 1796049358.137415,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -779,6 +795,10 @@
         {
           "ts": "2026-11-27 21:35",
           "msg": "blocked -> cancelled: operator cancel (chat): Haji yêu cầu huỷ để không tự chạy lại và sửa đè CV ShopBack"
+        },
+        {
+          "ts": "2026-11-30 21:35",
+          "msg": "cancelled -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -879,7 +899,7 @@
       "capability": "external-write",
       "execution_mode": "full",
       "priority": 2,
-      "status": "cancelled",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -895,7 +915,7 @@
       "current_run_id": "",
       "result": "",
       "created_at": 1795784623.995409,
-      "updated_at": 1795790158.026449,
+      "updated_at": 1796049358.137415,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -961,6 +981,10 @@
         {
           "ts": "2026-11-27 21:35",
           "msg": "blocked -> cancelled: operator cancel (chat): Haji yêu cầu huỷ để không tự chạy lại và sửa đè CV ShopBack"
+        },
+        {
+          "ts": "2026-11-30 21:35",
+          "msg": "cancelled -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -1070,5 +1094,5 @@
       ]
     }
   ],
-  "updated": 1796041652.7079492
+  "updated": 1796049478.2345998
 }
