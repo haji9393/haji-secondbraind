@@ -791,7 +791,7 @@
       "capability": "research",
       "execution_mode": "full",
       "priority": 2,
-      "status": "done",
+      "status": "archived",
       "needs_approval": false,
       "block_kind": "",
       "block_reason": "",
@@ -807,7 +807,7 @@
       "current_run_id": "",
       "result": "**Theo có điều kiện. Capability 7/10, Direction 7/10.** ShopBack đáng theo nếu Haji xác minh được mã đơn tháng 10 và vai Regional có quyền đặt ưu tiên, thử nghiệm và triển khai cùng các đội địa phương. Lever vẫn mở JD và form mã `efc922d8` khi kiểm ngày 27/11. Hạn tuyển và số suất TP.HCM chưa rõ. Thư 05/11 thiếu vị trí, mã và lý do. [JD chính thức](https://jobs.lever.co/shopback-2/efc922d8-8f50-4059-8da3-4b8efadb4b0d)\n\n| Chức năng JD | Việc Haji đã làm | Mức khớp |\n|---|---|---|\n| Phân khúc, campaign, flows | Sacombank: phụ trách phân khúc 4 tầng trên 350.000+ bản ghi. MAU chương trình tăng 35% so với trước. | Mạnh |\n| Cohort và thử nghiệm | SonKim Fashion: xây kênh email từ đầu, thử nội dung theo phân khúc. Tỷ lệ chuyển đổi email từ 2,4% lên 3,0%+. | Mạnh |\n| Tooling và automation | Bamboo Airways: xây khung dữ liệu, thống nhất bên chịu trách nhiệm, góp phần giảm khoảng 40% thời gian setup. | Mạnh |\n| Playbook và KPI khu vực | Wavemoney, U-money, Unitel: xây khung nội dung để các đội tự triển khai. | Khớp về chuyển giao. Cần thêm một ví dụ Haji quyết rollout dựa trên KPI đo được ở nhiều thị trường. |\n\nTừ BillEase, phần chuyển được là phân khúc hành vi, kích hoạt giao dịch đầu, thúc đẩy giao dịch lại và đo bằng cohort, thử nghiệm. ShopBack thay ràng buộc hạn mức và kỳ trả góp bằng bài toán ghi nhận đơn, chờ merchant xác nhận cashback và phối hợp ưu đãi với Commercial theo thị trường. [Nghiên cứu](projects/career/research/shopback-efc922d8-2026-11-27.md)\n\n### Brief v3 chờ Haji chốt\n\n- Lane **CRM / Lifecycle**, lấy CV BillEase tháng 11 làm nền. Luận điểm là Haji dùng hành vi khách hàng để thiết kế luồng giao dịch lại, đo hiệu quả rồi chuẩn hóa cách làm cho đội địa phương.\n- Headline ưu tiên `CRM & LIFECYCLE | TURNING EXISTING CUSTOMERS INTO REPEAT REVENUE`. Phương án hai `CRM & LIFECYCLE | TURNING FIRST PURCHASES INTO REPEAT BUSINESS`.\n- Mở bằng Taptap, SonKim Fashion và Wavemoney, sau đó tới Sacombank. Giọng CRM Manager trực tiếp triển khai, nói rõ Haji quyết gì, làm gì và kết quả thuộc về chương trình nào. Giữ Consultant ngắn cho CRM, automation và AI. Đề xuất bỏ Golf House.\n\n**Lương ShopBack chưa xác minh.** Adecco 2026 ghi 50-90 triệu gross/tháng ở Professional Services và 60-120 triệu ở FMCG cho Digital Marketing Manager 5+ năm tại TP.HCM. Bản bàn giao gán nhầm dải 50-90 cho Industrials, mình đã sửa. Jobstore ước tính 60-100 triệu/tháng, chưa rõ gross/net hay thưởng và chưa mở lại được trong lượt này. Chưa đủ căn cứ chốt mức kỳ vọng. [Adecco 2026](https://www.adecco.com/-/jssmedia/project/adecco/adeccovn/pdf/adecco-vietnam-salary-guide-2026.pdf)\n\nĐề xuất trước **18:00 ngày 28/11, giờ Việt Nam**, Haji chốt brief v3 và đối chiếu mã trên biên nhận tháng 10. Nếu có case rollout mạnh hơn Wavemoney, bổ sung phần Haji trực tiếp quyết và kết quả đo được. Đây là mốc nội bộ. Mình đã cập nhật [hồ sơ ShopBack](projects/career/co-hoi/shopback-regional-crm-manager-efc922d8.md) và [dòng tiến độ hiện có](projects/career/tien-do-ung-tuyen.md), giữ lịch sử và dừng ở Nhịp 1.",
       "created_at": 1795782101.1714401,
-      "updated_at": 1795782449.6348958,
+      "updated_at": 1796041652.696247,
       "lane": "",
       "team_id": "",
       "team_seq": 0,
@@ -863,6 +863,10 @@
         {
           "ts": "2026-11-27 19:27",
           "msg": "done"
+        },
+        {
+          "ts": "2026-11-30 19:27",
+          "msg": "done -> archived: đã kết thúc quá 3 ngày"
         }
       ]
     },
@@ -1066,5 +1070,5 @@
       ]
     }
   ],
-  "updated": 1795939381.7014852
+  "updated": 1796041652.7079492
 }

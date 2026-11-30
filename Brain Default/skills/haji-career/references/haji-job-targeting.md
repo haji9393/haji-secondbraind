@@ -98,6 +98,7 @@ ATS chỉ loại tự động qua: knockout questions, hard filter, file không 
 | 10/2026 | Phuc Long | Head of Digital Transformation (báo cáo COO) | Transformation | LinkedIn | Chưa phản hồi (nộp 23/10) | 2 cột, product mindset |
 | 10/2026 | ILA | Head of Customer Experience | CX | ? | Đã nộp, chưa phản hồi. Haji ghi nhận tình trạng tương tự Merap (25/11/2026) | ILA vừa mua Insider: ưu tiên CX technology |
 | 11/2026 | Home Credit Vietnam | CVM | CRM / CVM | LinkedIn | Chờ phản hồi | Nộp lần đầu 29/11/2026 (CV ATS v1.3), đã InMail job poster. Bản CV làm từ 10/2026 chưa nộp (Haji xác nhận 29/11/2026) |
+| 30/11/2026 | Binance | Growth & Campaign Manager - SEA | CRM / Growth | Portal Binance | Chờ phản hồi | Capability 7 / Direction 6,5. Haji xác nhận ngày nộp 30/11/2026. [Hồ sơ cơ hội](projects/career/co-hoi/binance-growth-campaign-manager-sea.md) |
 | ? | Generali Vietnam | Customer Experience Associate Manager | CX/BFSI | ? | Đã nộp, chưa có phản hồi (Haji xác nhận 24/11/2026) | 9 / 8 |
 | ? | AIA Vietnam | Agency Growth and Transformation, Senior Lead | Transformation/BFSI | ? | Đã nộp, chưa có phản hồi (Haji xác nhận 24/11/2026) | 8 / 8; JR-64554 |
 | ? | EY | Manager, Business Transformation (HCMC) | Transformation | ? | Đã nộp, chưa có phản hồi (Haji xác nhận 24/11/2026) | 7 / 8; 1724917 |

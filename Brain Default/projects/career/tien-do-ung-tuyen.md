@@ -1,6 +1,6 @@
 # Tiến độ ứng tuyển
 
-Cập nhật theo Haji ngày 27/11/2026. Mọi giờ theo Việt Nam.
+Cập nhật gần nhất theo Haji ngày 30/11/2026. Mọi giờ theo Việt Nam.
 
 ## Cơ hội đang có bước tuyển dụng
 
@@ -19,6 +19,7 @@ Các hồ sơ dưới đây đã nộp và đang chờ phản hồi. Trạng th�
 
 | Công ty | Vị trí | Ghi chú |
 |---|---|---|
+| Binance | Growth & Campaign Manager - SEA | Haji xác nhận đã nộp qua portal Binance ngày 30/11/2026. Chờ phản hồi. [Hồ sơ](projects/career/co-hoi/binance-growth-campaign-manager-sea.md) |
 | Zalo | Vertical Business Manager, Zalo Open Platform | Haji xác nhận đã nộp qua portal zalo.careers ngày 27/11. Chờ phản hồi. [Hồ sơ](projects/career/co-hoi/zalo-vertical-business-manager.md) |
 | Generali Vietnam | Customer Experience Associate Manager | Haji xác nhận đã nộp ngày 24/11. |
 | AIA Vietnam | Agency Growth and Transformation, Senior Lead (JR-64554) | Đã nộp, chưa phản hồi. |

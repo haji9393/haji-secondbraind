@@ -1,0 +1,58 @@
+NAME|PHUONG HOANG
+HEAD|GROWTH & LIFECYCLE | TURNING CUSTOMER DATA INTO MEASURABLE REVENUE
+CONTACT|+84 81 222 6707 | hoangphuong9393@gmail.com | linkedin.com/in/haji9393 | Ho Chi Minh City, Vietnam (open to remote)
+SEC|SUMMARY
+PARA|Growth and lifecycle professional with an 11-year career, including 7 years taking users of banks, e-wallets, a securities firm and retailers in Southeast Asia from first sign-up to first transaction, repeat use and second-product adoption. Sets funnel KPIs with leadership, then brings Marketing, Product, Tech, Data and Compliance behind one revenue goal, judging each campaign on incremental results against control groups. Programs lifted MAU 35% in a banking app and returned 4-6x on average. Now looking to own user growth across Southeast Asian markets, remotely.
+SEC|HIGHLIGHTS
+BUL|**Program ROI:** 4-6x on average, peaking at 18x and 50x in aviation and travel; 73% of programs renewed for 2-3 more cycles
+BUL|**Activation and cross-sell:** 35% MAU growth and 65% more digital transactions among players at Sacombank; 68% more TP Bank customers using 2+ digital banking products
+BUL|**Revenue and conversion:** 2x channel revenue in retail web push; 180% more direct leads at Generali; email conversion from 2.4% to 3.0%+
+BUL|**Scale and markets:** 70+ organizations in 11 industries across Vietnam, Laos and Myanmar; largest program at 5 million active subscribers and 100M+ push messages a month; playbooks synced across Insider's 13 markets
+SEC|EXPERIENCE
+COMPANY|INSIDER ONE
+ITALIC|Global CDP and customer engagement platform; #1 Leader on the G2 Fall 2026 Mobile Marketing Grid, ahead of Braze, CleverTap and Iterable
+ROLE|Customer Success Lead | 06/2022 - 06/2026
+ROLE2|Promoted from Customer Success Manager | 01/2019 - 05/2022
+PARA|**Scope:** owned lifecycle strategy and campaign results for 70+ organizations, from banks, e-wallets and securities to telcos and retailers, working inside each team as its own growth and CRM lead.
+PARA|**Team and reach:** led Insider's onboarding and renewal teams, and brought 10+ stakeholders per program, across client and Insider teams, behind one revenue goal.
+GROUP|Funnel growth: from sign-up to first transaction and regular use
+BUL|Designed activation journeys from first login to first transaction to regular use, and picked up customers who stalled along the way.
+BUL|**Sacombank:** owned the 4-tier segmentation (350,000+ records) for a gamified program built on QR payments and other digital banking services. 45% of app users joined, MAU rose 35%, and players made 65% more digital transactions than non-players.
+BUL|**TP Bank:** took a digital bank program through 3-5 rounds of security review, live in 6 months, with cross-sell built into onboarding; these customers were 68% more likely to use 2+ digital banking products than standard card openers.
+BUL|**MB Securities:** turned leadership goals into 7 investor-lifecycle use cases, from acquisition and onboarding to retention, monetization and win-back, and designed the CEO dashboard used to reset KPI targets and focus resources.
+BUL|**Wavemoney, U-money, VETC:** built top-up, merchant payment and QR payment journeys to move e-wallet users from first use to regular payments.
+GROUP|Repeat use: cross-sell, win-back and reactivation
+BUL|Ran always-on and one-off campaigns for cross-sell, win-back and never-transacted customers, deciding audience, offer, message and timing.
+BUL|Built "uses X, suggest Y" logic from behavior, value and product holding, so the next product is offered when a customer is most likely to take it.
+BUL|Deployed and orchestrated 9 channels, including email, app and web push, in-app, SMS and Zalo ZNS, with triggers and frequency rules so the same budget reached more customers and converted better.
+BUL|**FPT Shop, CellphoneS:** ran installment journeys at the point of purchase. CellphoneS web push, rebuilt around the purchase cycle in 4 months, contributed to 35% higher conversion and 2x channel revenue.
+BUL|**Taptap:** after install-led acquisition, kept new users coming back with loyalty points, voucher redemption and offers.
+GROUP|Paid audiences, creative and incentives
+BUL|Orchestrated paid and owned media by syncing CDP segments to Meta, Google and TikTok for retargeting and lookalike audiences, reusing data points to save budget while lifting results.
+BUL|**Generali:** mapped the lead workflow with Marketing, IT and Compliance and launched the first campaign in 3 months, contributing to 180% more direct leads and a 38% higher qualification rate than paid leads.
+BUL|Designed voucher, loyalty-point and gamified reward mechanics, choosing which segments received an incentive and which were held back.
+BUL|Reviewed push, SMS, email, in-app and on-site messages before launch for clarity, accuracy and brand fit, and gave design and content teams specific fixes. For Wavemoney, U-money and Unitel, built a pre-approved content framework so teams in Myanmar and Laos could scale campaigns on their own.
+GROUP|Experiments and revenue measurement
+BUL|Set up A/B tests and holdout groups for campaigns that mattered, and judged results on incremental revenue and conversion, not on sends or opens.
+BUL|Built ROI projections and trackers with marketing teams, read weekly by funnel and cohort, to decide where the next budget should go.
+BUL|**SonKim Fashion:** built the email channel from scratch. Segment-level A/B tests on content lifted conversion from 2.4% to over 3.0%.
+BUL|Checked reports before they reached leadership and turned findings into the next round of optimization, moving repeatable steps to automation and AI workflows.
+GROUP|Product, platforms and team leadership
+BUL|Distilled common needs across brands and built the business case that persuaded the global product team to build high-impact features for Vietnam, often the first market for new products as Insider grew from 2 to 40+ products.
+BUL|Know CleverTap and MoEngage in depth and led migrations from CleverTap and Salesforce to Insider, mapping data and journeys between platforms.
+BUL|Led 3 senior Customer Success Managers (5-7 years each) and saw one promoted to Enterprise Customer Success. Trained 300+ people from director to frontline, including 12-18 "Journey Makers" at MB Securities who now run the program themselves.
+PLAIN|One of 3 employees in Vietnam granted Insider One equity in 2022, for sustained business impact and a market playbook other regions adopted.
+PLAIN|Selected clients: Sacombank, TP Bank, MB Securities, Generali, Wavemoney, U-money, Taptap, CellphoneS, Vietnam Airlines, Vinpearl.
+COMPANY2|DIGITAL AGENCIES | IDM, Alpha Leapers, Climax Interactive, Biz-Eyes
+ROLE2|Senior Project Management Specialist | 09/2015 - 12/2018
+BUL|Delivered 15+ digital projects for Vinamilk, Prudential, Novaland, Honda and Lazada.
+SEC|SKILLS
+LABEL|**Growth & lifecycle:** funnel KPIs, activation and first-transaction journeys, cross-sell and next best offer, win-back and reactivation, incentives and loyalty mechanics
+LABEL|**Audiences & channels:** behavior and value segmentation, paid and owned audience sync, email, push, in-app, SMS and Zalo ZNS, frequency rules
+LABEL|**Experiments & analysis:** A/B tests, holdouts and incremental revenue, cohort and funnel analysis, ROI tracking
+LABEL|**Engagement & CDP:** Insider One, CleverTap, MoEngage, Salesforce, Klaviyo, Netcore, HubSpot
+LABEL|**Analytics, AI & delivery:** Excel, Power BI (reporting), GA4, GTM, Looker Studio, Claude, ChatGPT, Jira, Lark
+SEC|EDUCATION & LANGUAGES
+PLAIN|University of Finance & Marketing | BA in Brand Management | 2011 - 2015
+PLAIN|Talent Connect Plus | Data-Led Leadership (TCP-DML) | 2025
+LABEL|**Languages:** Vietnamese (native), English (full professional proficiency)

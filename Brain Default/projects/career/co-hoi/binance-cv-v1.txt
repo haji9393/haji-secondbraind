@@ -1,0 +1,59 @@
+NAME|PHUONG HOANG
+HEAD|GROWTH & CAMPAIGNS | TURNING CUSTOMER DATA INTO MEASURABLE REVENUE
+CONTACT|+84 81 222 6707 | hoangphuong9393@gmail.com | linkedin.com/in/haji9393 | Ho Chi Minh City, Vietnam (open to remote)
+SEC|SUMMARY
+PARA|Growth and lifecycle professional with an 11-year career, including 7 years running campaigns from first sign-up to first transaction and repeat use for banks, e-wallets, a securities firm and consumer apps in Vietnam, Laos and Myanmar. Owns each campaign from brief to readout: sets funnel KPIs with leadership, builds behavior-based segments and journeys across email, push and in-app, reuses the same audiences in Meta and Google, tests message, content and timing every week, and reads holdouts and cohorts to decide where budget and incentives go next. Now looking to own growth targets in-house across Southeast Asian markets.
+SEC|HIGHLIGHTS
+BUL|**Financial services:** 5+ years growing sign-up, activation, first transaction and repeat use for banks, e-wallets, a securities firm and insurers
+BUL|**Commercial impact:** programs returned 4-6x their investment on average
+BUL|**Scale:** 70+ organizations, 11 industries; largest program at 5 million active subscribers and 100M+ push messages a month
+BUL|**Markets:** delivered in Vietnam, Laos and Myanmar on campaign playbooks shared across 13 markets
+SEC|EXPERIENCE
+CONS|CONSULTANT | Golf House Vietnam | 07/2026 - 09/2026
+BUL|3-month engagement as General Manager: turned a golf training center into a golf-tech business of 5 service units, setting the business plan, staff KPIs, CRM, web and app, and a 3-tier B2B offer.
+COMPANY|INSIDER ONE
+ITALIC|Global CDP and customer engagement platform, Gartner Magic Quadrant Leader 5 years running
+ROLE|Customer Success Lead | 06/2022 - 06/2026
+ROLE2|Promoted from Customer Success Manager | 01/2019 - 05/2022
+PARA|Owned lifecycle and campaign strategy and results for 70+ organizations in Vietnam, Laos and Myanmar. Set funnel priorities with each client's leadership sponsors, brought the client's Marketing, Product, Tech, Data and Compliance teams behind one revenue goal, and led Insider's onboarding and renewal teams through each account stage, working with sales, product and operations.
+GROUP|Funnel growth: from sign-up to first transaction
+BUL|Designed activation journeys that turned new sign-ups into active, transacting customers, and re-engaged those who stalled after login or before their first transaction.
+BUL|**MB Securities:** turned leadership goals into 7 investor-lifecycle use cases, from acquisition and onboarding to retention, monetization and win-back, and designed the CEO dashboard the CEO used to reset KPI targets and focus resources.
+BUL|**TP Bank:** built cross-sell into onboarding. These customers were 68% more likely to use 2+ digital banking products than customers who opened cards through the standard process.
+BUL|**Wavemoney, U-money, VETC:** built top-up, merchant payment and QR payment journeys to move e-wallet users from first use to regular payments.
+BUL|**Taptap:** after install-led acquisition, designed journeys around loyalty points and voucher redemption that kept new users coming back.
+GROUP|CRM and lifecycle: activation, retention and reactivation
+BUL|Segmented by behavior, transaction activity, value, lifecycle stage and product holding, with separate always-on journeys for never-transacted, lapsed and cross-sell-ready customers.
+BUL|Deployed and orchestrated 9 channels, including email, app and web push, in-app, SMS and Zalo ZNS, with triggers, segments and frequency rules so the same budget reached more customers and converted better.
+BUL|**Sacombank:** owned the 4-tier segmentation (350,000+ records) for a gamified program built on QR payments and other digital banking services. 45% of app users joined, MAU rose 35%, and players made 65% more digital transactions than non-players.
+BUL|**CellphoneS:** rebuilt a declining web push program around the purchase cycle in 4 months; engagement rose from 74% to 86% and channel revenue doubled.
+BUL|Designed opt-in consent into journeys and cleared customer communications through client Security, Audit and Compliance reviews.
+GROUP|Paid audiences, creative and incentives
+BUL|Orchestrated paid and owned media by syncing CDP segments to Meta, Google and TikTok for retargeting and lookalike audiences. Reused data points to save budget while lifting results.
+BUL|**Generali:** mapped the lead workflow with Marketing, IT and Compliance and launched the first campaign in 3 months, contributing to 180% more direct leads and a 38% higher qualification rate than paid leads.
+BUL|Turned campaign goals into briefs for design and content teams, then reviewed push, email, in-app and on-site messages before launch for clarity, accuracy and brand fit.
+BUL|Designed voucher, loyalty-point and gamified reward mechanics, choosing which segments received an incentive and which were held back.
+BUL|**Wavemoney, U-money, Unitel:** built a pre-approved content framework so teams in Myanmar and Laos could write on-brand copy and scale campaigns on their own.
+GROUP|Experimentation and performance measurement
+BUL|Set baselines and holdout groups to measure incremental conversion and revenue, built ROI forecasts and trackers, and ran weekly funnel and cohort reviews to recommend where the next budget should go.
+BUL|**SonKim Fashion:** built the email channel from scratch. Segment-level A/B tests on content lifted conversion from 2.4% to over 3.0%.
+BUL|Reviewed reports and data before they reached leadership, checking that the numbers held, then turned the findings into the next round of optimization.
+GROUP|Cross-functional and multi-market leadership
+BUL|Turned patterns across the portfolio into campaign playbooks; one built in Vietnam was adopted by other regions and recognized by headquarters.
+BUL|Led SteerCo strategy reviews with leadership sponsors and aligned 10+ stakeholders per program on a shared plan.
+BUL|Worked with Product to identify needs across brands, made the business case and persuaded the global product team to build high-impact features for Vietnam.
+BUL|Led 3 senior Customer Success Managers (one promoted to Enterprise Customer Success) and trained 300+ people from director to frontline, including 12-18 "Journey Makers" at MB Securities who now run the program themselves.
+PLAIN|Selected clients: Sacombank, TP Bank, MB Securities, Generali, Wavemoney, U-money, Taptap, FPT Shop, CellphoneS, plus travel, retail, telecom and logistics brands.
+COMPANY2|DIGITAL AGENCIES | IDM, Alpha Leapers, Climax Interactive, Biz-Eyes
+ROLE2|Senior Project Management Specialist | 09/2015 - 12/2018
+BUL|Delivered 15+ digital projects for Vinamilk, Prudential, Novaland, Honda and Lazada.
+SEC|SKILLS
+LABEL|**Growth & campaigns:** integrated campaign planning, funnel KPIs, activation and first-transaction journeys, cross-sell, win-back and reactivation, promotional incentives and loyalty mechanics
+LABEL|**CRM & lifecycle:** behavior and value segmentation, automated journeys, email, push and in-app messaging, frequency rules, paid and owned audience sync
+LABEL|**Experimentation & analysis:** A/B tests, holdouts and incrementality, cohort and funnel analysis, ROI tracking, KPI reporting
+LABEL|**Engagement & CDP:** Insider One, CleverTap, MoEngage, Salesforce, Klaviyo, Netcore, HubSpot
+LABEL|**Analytics, AI & delivery:** Excel (Pivot Tables), Power BI (reporting), GA4, GTM, Looker Studio, Claude, ChatGPT, Jira, Lark
+SEC|EDUCATION & LANGUAGES
+PLAIN|University of Finance & Marketing | BA in Brand Management | 2011 - 2015
+PLAIN|Talent Connect Plus | Data-Led Leadership (TCP-DML) | 2025
+LABEL|**Languages:** Vietnamese (native), English (full professional proficiency)

@@ -1,4 +1,52 @@
-# CHAGEE Việt Nam | Chuẩn bị gọi sàng lọc DTC
+# CHAGEE Việt Nam | Phỏng vấn DTC Membership & Loyalty
+
+## Vòng 1 trực tiếp với GM và HR Manager Việt Nam
+
+**14:00 thứ Tư, 02/12/2026, giờ Việt Nam.** Mốc và thành phần theo cập nhật của Haji sau cuộc gọi 27/11. Cần đối chiếu thư mời về địa chỉ, tên người gặp và ngôn ngữ trao đổi. [Trao đổi sau cuộc gọi](memory/conversations/2026-11-27.md#L413)
+
+**Thông điệp cần đọng lại:** Haji đã làm công việc đưa chương trình hội viên từ dữ liệu, thể lệ và kênh đến lúc khách dùng được tại cửa hàng. Haji biết đọc kết quả sau khi chương trình chạy và có thể cùng đội Việt Nam chịu trách nhiệm cho một chỉ tiêu mua lại cụ thể. Có hai việc cần chứng minh trong phòng: cách trực tiếp xử lý vướng mắc và cách quyết định chương trình nào đáng tiếp tục đầu tư.
+
+CHAGEE mô tả công việc qua ba phần: app, hội viên và các kênh thương hiệu tiếp cận trực tiếp khách. Bài tuyển của hãng nhấn việc Việt Nam có tiếng nói khi chạy chiến dịch cùng APAC. Một JD cũ của CHAGEE Vietnam cụ thể hơn về kiểm thử app, phát voucher, thiết lập dữ liệu hội viên và GMV, đồng bộ việc chạy chiến dịch trên app và tại quầy. Dùng đó để chuẩn bị tình huống phỏng vấn. Quyền quyết và KPI vòng này vẫn cần GM xác nhận. Tại thời điểm rà 16:54 ngày 30/11, trang nhà đầu tư mới hiển thị lịch công bố Q3. Phần chuẩn bị này dùng tín hiệu tại Việt Nam và JD. [JD hiện tại](https://vn.linkedin.com/jobs/view/dtc-direct-to-customer-loyalty-membership-manager-vietnam-at-chagee-vietnam-4474677032) · [Bài tuyển của CHAGEE Vietnam](https://nl.linkedin.com/company/chagee-vietnam) · [JD cũ](https://vn.linkedin.com/jobs/view/e-commerce-loyalty-membership-manager-at-chagee-vietnam-4152661074) · [Lịch công bố Q3](https://investor.chagee.com/news-releases/news-release-details/chagee-announce-third-quarter-2026-financial-results-november-30)
+
+### Mở đầu khoảng một phút
+
+> Trong bảy năm ở Insider, phần việc mình làm nhiều nhất là cùng đội thương hiệu đưa CRM và chương trình hội viên vào vận hành. Ở FPT Shop, mình triển khai hành trình qua Zalo ZNS và Mini App, rồi đào tạo đội làm việc với cửa hàng để họ chạy được. Ở Sacombank, mình trực tiếp phụ trách phân khúc cho chương trình kích hoạt app. Điều làm mình quan tâm đến CHAGEE là app đã có đặt trước, tích điểm và những chiến dịch như Gift a Friend. Mình muốn theo bài toán của một thương hiệu đủ sâu để biết khách quay lại vì điều gì, cửa hàng gặp vướng ở đâu và chương trình nào thực sự đáng đầu tư tiếp.
+
+Nguồn cho lời mở đầu: CV CHAGEE PDF sửa 05/11, trang 1, đọc lại ngày 30/11; kho dữ kiện mục E2/E3. [Kho dữ kiện CV](skills/haji-career/references/haji-cv-evidence-bank.md) · [App CHAGEE](https://apps.apple.com/vn/app/chagee/id6502439682) · [Gift a Friend tại Việt Nam](https://e.nhipcaudautu.vn/su-kien-doanh-nghiep/dua-ban-sac-viet-vao-hanh-trinh-ket-noi-van-hoa-qua-tra-3366117/)
+
+### Ba câu chuyện để GM hỏi sâu
+
+| Khi GM hỏi | Câu chuyện và cách kể | Chi tiết cần tập |
+|---|---|---|
+| Bạn từng nối kênh số với đội cửa hàng thế nào? | **FPT Shop.** Dẫn từ hành trình theo chu kỳ mua qua Zalo ZNS và Mini App đến đào tạo đội làm việc với cửa hàng. Nêu rõ việc mình trực tiếp triển khai và phần đội FPT tiếp quản. | Chọn một điểm chạm có thật, một quyết định về kênh hoặc thời điểm, và điều đội cửa hàng cần làm khác. Chuẩn bị tên một chỉ số từng theo dõi nếu nhớ được định nghĩa. |
+| Bạn làm gì để khách trên app thực hiện một hành vi có giá trị? | **Sacombank.** Trực tiếp phụ trách phân khúc bốn tầng từ hơn 350.000 bản ghi. Thử thách gắn với thanh toán QR và dịch vụ ngân hàng số. 45% người dùng app tham gia, MAU tăng 35% so với trước chương trình. | Giải thích cách một tầng dẫn tới một thử thách khác. Nếu bị hỏi về tác động, nói rõ MAU là so trước/sau. Chênh lệch giao dịch giữa người chơi và người không chơi chịu ảnh hưởng của việc họ tự chọn tham gia. |
+| Bạn từng làm loyalty gắn với trải nghiệm tại chỗ chưa? | **Vinpearl & VinWonders.** Cùng Digital và Operations nối điểm chạm tại điểm đến với kênh trực tiếp, theo OKR năm. Dùng để nói về cách chương trình sống được qua nhiều mùa và nhiều đội. | Chuẩn bị một điểm chạm đã triển khai. Chỉ dùng +55% hội viên hoặc 1,8 lần tỷ lệ chuyển đổi nếu nhớ kỳ đo và mẫu số. Nếu GM hỏi phối hợp Product khu vực, dùng thêm case Smart Recommendation trong kho dữ kiện, mục E8. |
+
+Đối chiếu CV CHAGEE trang 1, mục DTC channel operations và Member operations & loyalty, với kho dữ kiện E2/E3/E7/E8. Số gia hạn và MRR FPT Shop thuộc kết quả quan hệ doanh nghiệp tại Insider. Mỗi câu chuyện nên đủ 75–90 giây trước khi để người phỏng vấn hỏi tiếp. [Kho dữ kiện CV](skills/haji-career/references/haji-cv-evidence-bank.md)
+
+### Hai tình huống nên luyện thành tiếng
+
+**“Gift a Friend xong, bạn sẽ làm gì để khách quay lại?”** Mình sẽ tách người gửi quà và người nhận quà. Với người nhận, xem họ nhận quà, đổi quà rồi có đặt đơn trả tiền hay không. Với nhóm có đơn trả tiền đầu tiên, đo tỷ lệ có đơn trả tiền thứ hai trong 30 ngày và chỉ so các nhóm đã đủ thời gian quan sát. Nếu có thể nối dữ liệu hội viên app với POS, kiểm thêm họ quay lại ở kênh nào. Sau đó chọn một điểm rơi để thử, ví dụ thông báo đặt lại món cũ nếu tính năng cho phép hoặc một quyền lợi nhỏ nếu dữ liệu cho thấy giá là rào cản. Giữ một nhóm đủ điều kiện không nhận can thiệp để ước lượng số đơn tăng thêm. Cùng Finance và cửa hàng đọc phần đóng góp sau chi phí sản phẩm, ưu đãi và chi phí biến đổi. Đây là cách tiếp cận đề xuất, cần số nội bộ để chọn điểm rơi và phép thử. [Cơ chế chiến dịch](https://e.nhipcaudautu.vn/su-kien-doanh-nghiep/dua-ban-sac-viet-vao-hanh-trinh-ket-noi-van-hoa-qua-tra-3366117/)
+
+**“Khách có voucher hợp lệ nhưng nhiều cửa hàng báo không đổi được, bạn xử lý sao?”** Mình lấy vài giao dịch lỗi, khoanh cửa hàng, khung giờ và cơ chế ưu đãi, rồi cùng đội kiểm từ điều kiện hiển thị trên app đến cấu hình và thao tác ở quầy. Song song, thống nhất với Store Ops/CS một hướng xử lý tạm đủ rõ cho khách theo chính sách đã duyệt. Nếu lỗi nằm ở hệ thống dùng chung, gửi APAC/IT ví dụ tái hiện và mức độ ảnh hưởng, rồi kiểm lại luồng tại một điểm bán trước khi mở rộng. Theo dõi lỗi đổi quà và phản ánh của khách sau khi sửa. [Phạm vi JD hiện tại](https://vn.linkedin.com/jobs/view/dtc-direct-to-customer-loyalty-membership-manager-vietnam-at-chagee-vietnam-4474677032) · [JD cũ về vận hành voucher](https://vn.linkedin.com/jobs/view/e-commerce-loyalty-membership-manager-at-chagee-vietnam-4152661074)
+
+**Nếu hỏi 90 ngày đầu:** Tháng đầu đi cửa hàng, rà luồng app/POS, cách xử lý lỗi ưu đãi và số nền theo nhóm khách. Tháng hai cùng GM chọn một điểm nghẽn và chạy thử với nhóm hoặc cụm cửa hàng phù hợp. Tháng ba chốt qua số đơn tăng thêm, chi phí và khả năng vận hành, rồi quyết định nhân rộng, sửa hoặc dừng. Hỏi ngược GM chỉ số cần ưu tiên trước khi đề xuất mục tiêu số.
+
+### HR có thể xoáy vào ba điểm
+
+- **Vì sao chuyển in-house và chưa làm chủ POS F&B?** “Ở Insider mình phụ trách phần triển khai CRM, kênh và chương trình cùng đội thương hiệu. Phần mình muốn chịu sâu hơn là mục tiêu mua lại của một thương hiệu và những quyết định hằng tuần để cải thiện nó. Với POS, mình sẽ học quy trình tại quầy cùng Store Ops, đi trọn luồng đang chạy và dùng dữ liệu giao dịch để ưu tiên điểm cần sửa.” Khi hỏi kinh nghiệm lãnh đạo, nêu vai trò trực tiếp với đội onboarding và renewal ở từng giai đoạn. Sales là đội phối hợp. [Kho dữ kiện CV](skills/haji-career/references/haji-cv-evidence-bank.md)
+- **CV ghi Consultant từ 07/2026 đến hiện tại.** Bản CV CHAGEE ghi cả Golf House và một dòng tư vấn khác. Riêng Golf House, Haji đã xác nhận giai đoạn 07–09/2026. Khi được hỏi, tách rõ thời gian từng engagement, kiểm lại các đầu việc khác còn hiệu lực và trả lời ngày có thể bắt đầu theo tình hình thực tế. [Kho dữ kiện CV](skills/haji-career/references/haji-cv-evidence-bank.md)
+- **Bạn có linh hoạt trong khung đã nói không?** “Mình hiểu mốc chị chia sẻ là khoảng 60 triệu/tháng, có thể linh hoạt theo cấp bậc, có tháng 13 và thưởng quý. Chị cho mình xác nhận đây là gross và thưởng mục tiêu ở mức đạt KPI được tính thế nào nhé. Mình muốn cân phần thu nhập bảo đảm cả năm cùng phạm vi vai trước khi phản hồi mức phù hợp.” Nếu HR hỏi lương gần nhất, dùng 92–95 triệu gross/tháng. Không dùng mức giả định làm mức sàn. Nếu 60–72 triệu là gross và đủ 13 tháng bảo đảm, phần cố định tương ứng 780–936 triệu/năm, thấp hơn khoảng 15–32% so với mốc Insider 1.104–1.140 triệu theo 12 tháng, trước thưởng hai bên. Riêng kịch bản 72 triệu, khoảng cách là 168–204 triệu/năm. Vòng 2 mới là mốc HR nêu để làm tham chiếu và phiếu lương. [Trao đổi với HR](memory/conversations/2026-11-27.md#L413) · [Mốc lương Insider](memory/facts/haji-luong-gan-nhat-insider.md)
+
+### Câu hỏi để tự đánh giá cơ hội
+
+1. **GM:** “Sau 90 ngày, kết quả nào anh/chị sẽ dùng để đánh giá người này đang làm tốt? Hiện điểm nghẽn lớn nhất nằm ở đơn đầu, mua lại hay trải nghiệm tại cửa hàng?”
+2. **GM:** “Nếu số liệu cho thấy nên đổi cơ chế ưu đãi hoặc thử ở một nhóm cửa hàng, phần nào team Việt Nam tự quyết được? Anh/chị có thể cho mình một ví dụ gần đây về cách Việt Nam và APAC cùng ra quyết định không?” Tùy câu trả lời, hỏi ai giữ dữ liệu app/POS, ngân sách ưu đãi và nguồn lực Store Ops.
+3. **HR:** “Vai này báo cáo trực tiếp cho ai và phối hợp với APAC theo cơ chế nào? Phần thưởng quý đang gắn với KPI cá nhân hay kết quả chung của thị trường?”
+
+**Trước tối 01/12:** Nếu thuận tiện, đặt một đơn nhỏ qua app và nhận tại quầy. Ghi lại một điểm giúp khách tiện hơn, một điểm cần hỏi và một giả thuyết có thể đo. Tập nói lời mở, FPT Shop, Sacombank và hai tình huống trên. Xác nhận lại thư mời, bản CV phía CHAGEE đang dùng nếu có dịp, và tự chốt mức đánh đổi đãi ngộ trước khi bước vào phòng.
+
+## Ghi chú nghiên cứu và sàng lọc trước vòng 1
 
 Cập nhật 26/11/2026. Gọi HR lúc 11:15 thứ Sáu 27/11, giờ Việt Nam. Haji xác nhận đã ứng tuyển nhánh DTC. CV đối chiếu là `CV_Phuong Hoang_Apply for CHAGEE.pdf` trong Downloads, sửa ngày 05/11, với tiêu đề “DTC & MEMBER OPERATIONS | TURNING MEMBERS INTO RECURRING REVENUE”. Cần HR xác nhận chức danh, mã tuyển và bản CV họ nhận.
 
