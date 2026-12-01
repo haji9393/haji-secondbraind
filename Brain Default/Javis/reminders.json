@@ -31,16 +31,17 @@
       "cron": "",
       "script": "",
       "label": "NAB - Kiểm tra kết quả chọn vòng 1",
-      "status": "pending",
+      "status": "done",
       "muc_quyen": "full",
       "remember_last": false,
       "speak": false,
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1795677753.983346,
-      "fired_at": 0.0,
+      "fired_at": 1796094183.771515,
       "result": "",
-      "error": ""
+      "error": "",
+      "last_slot": 1796094000.0
     },
     {
       "id": "r_23b3d7164e",
@@ -108,5 +109,5 @@
       "last_slot": 1795682650.152728
     }
   ],
-  "updated": 1795770026.898756
+  "updated": 1796094183.771528
 }
