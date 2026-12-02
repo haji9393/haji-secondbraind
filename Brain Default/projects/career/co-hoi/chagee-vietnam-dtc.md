@@ -1,5 +1,59 @@
 # CHAGEE Việt Nam | Phỏng vấn DTC Membership & Loyalty
 
+Ngày 02/12/2026, Haji xác nhận đã phỏng vấn xong vòng 2 và sẽ nhận kết quả trong tối đa hai tuần. Nhắc theo dõi kết quả lúc 16:00 ngày 16/12, giờ Việt Nam, nếu chưa có phản hồi.
+
+## Lời giới thiệu tiếng Anh và cách chọn câu chuyện
+
+Chuẩn bị cho vòng 1 lúc 14:00 ngày 02/12/2026. Đối chiếu JD DTC Loyalty & Membership Manager và tin DTC Operations Manager cùng phạm vi với CV CHAGEE PDF sửa 05/11, trang 1–2, và kho dữ kiện E2–E5/E8. [JD DTC Membership & Loyalty](https://www.linkedin.com/jobs/view/4474677032) · [JD DTC Operations](https://vn.linkedin.com/jobs/view/dtc-direct-to-consumer-operations-manager-at-chagee-vietnam-4430927101) · [Kho dữ kiện CV](skills/haji-career/references/haji-cv-evidence-bank.md)
+
+### Lời mở đầu 45–60 giây
+
+> Hi, I’m Phuong. I spent seven years at Insider, most recently as Customer Success Lead. A lot of my work started with a business question like, “How do we give customers a reason to come back?”
+>
+> The answer might be in when you reach out to a customer or what happens when they walk into a store. My job was to get our team and the brand’s marketing, tech and operations teams working on the same problem. We’d find where customers were getting stuck, make a change and see what they actually did next. I’ve done that across retail, hospitality and banking.
+>
+> At CHAGEE, I’d like to do that for one brand and be accountable for what happens after the first order. If a customer orders ahead and picks up a drink, what would make them do it again? That’s a question I’d enjoy working on with both the app team and the stores.
+
+Khi được yêu cầu kể tiếp, mở FPT Shop bằng một bước trong hành trình mua, quyết định cá nhân và cách bàn giao. Khi người hỏi muốn nghe một kết quả đo được, chuyển sang Sacombank.
+
+### Cách đọc JD và chọn bằng chứng
+
+- **Vận hành kênh và trải nghiệm khách hàng.** App, hội viên và các kênh trực tiếp thuộc cùng phạm vi. Bản tuyển cũ nêu app testing, phát và xử lý voucher, cấu hình chiến dịch trên app và tại quầy. Mang **FPT Shop** để chứng minh từng phối hợp được với đội làm việc với cửa hàng. Tập trước một điểm chạm thật, vai trò ZNS/Mini App và cách bạn bàn giao. Số MRR trong case thuộc quan hệ FPT Shop với Insider.
+- **Hội viên và phân tích hành vi.** JD nhấn CRM theo nhóm khách và dùng dữ liệu để cải thiện vận hành. Mang **Sacombank** để chứng minh biến phân khúc thành hành vi trong app. Mang **Vinpearl & VinWonders** nếu hỏi thẳng loyalty đa điểm, nói về điểm chạm tại điểm đến và OKR chung với Digital/Operations. Chỉ dùng +55% hội viên khi nhớ kỳ đo và mẫu số. Có thể dùng **SonKim Fashion** nếu họ hỏi cách thử nghiệm, từ email mới triển khai đến thử nội dung theo phân khúc, tỷ lệ chuyển đổi từ 2,4% lên trên 3,0%.
+- **Quy trình, tuân thủ và phối hợp với khu vực.** Tin của CHAGEE Vietnam nhấn Việt Nam có đóng góp khi triển khai cùng Regional User Operations. Mang **Smart Recommendation** khi hỏi cách đưa nhu cầu sở tại vào đội Product: viết yêu cầu đo hiệu quả, bảo vệ đề xuất, theo tới ra mắt và triển khai. Mang **Bamboo Airways** khi hỏi chuẩn hóa vận hành: thống nhất quy tắc dữ liệu và quyền sở hữu giữa Marketing, IT, Data, với thời gian thiết lập giảm khoảng 40%. Mang **Generali** nếu hỏi cách đưa Compliance vào quy trình phát hành. [Bài tuyển của CHAGEE Vietnam](https://nl.linkedin.com/company/chagee-vietnam) · [JD cũ về app và voucher](https://vn.linkedin.com/jobs/view/e-commerce-loyalty-membership-manager-at-chagee-vietnam-4152661074) · [Kho dữ kiện CV](skills/haji-career/references/haji-cv-evidence-bank.md)
+
+JD xác nhận vận hành và cải thiện trải nghiệm. KPI ưu tiên, quyền chỉnh ưu đãi, quyền truy cập dữ liệu app/POS và phạm vi ngân sách tại Việt Nam cần hỏi GM. CHAGEE tuyển O2O riêng với trách nhiệm giao hàng và quản lý đối tác nền tảng. [Bài tuyển DTC và O2O của CHAGEE](https://nl.linkedin.com/company/chagee-vietnam)
+
+**FPT Shop, nếu hỏi ví dụ sát cửa hàng**
+
+> At FPT Shop, I worked on purchase journeys using Zalo messages and a mini app to connect digital and in-store touchpoints. I also trained the team that worked with stores so they could run those journeys. The part I’d bring to CHAGEE is making sure a digital campaign still works when a customer walks into a store.
+
+**Sacombank, nếu hỏi một việc bạn trực tiếp làm và đo được**
+
+> At Sacombank, the goal was to get more customers to use digital banking services. I was responsible for building four customer segments from over 350,000 records. The campaign used challenges that included QR payments and other digital banking actions. Forty-five percent of app users took part, and monthly active users were up 35 percent compared with before the campaign.
+
+So sánh MAU trước/sau. Giữ chi tiết bốn phân khúc, logic chọn hành vi và phạm vi cá nhân sẵn để trả lời khi được hỏi thêm.
+
+**Nếu GM hỏi cách phối hợp Việt Nam với APAC**
+
+> I’d start by understanding what needs to stay consistent across markets. If something works differently in Vietnam, I’d bring the regional team a concrete example from a store or the app, show how many customers are affected if we can measure it, and propose a small test with a clear success measure.
+
+**Nếu GM hỏi chưa trực tiếp vận hành chuỗi F&B**
+
+> My experience is in CRM and channel operations from the platform side. At CHAGEE, I’d start by spending time with store teams and following a few app orders from checkout to pickup. That would help me see which issues we can fix locally and which need a change to the shared app.
+
+### Chuẩn bị khi GM dùng tiếng Trung hoặc có phiên dịch
+
+Chưa xác minh được danh tính, quốc tịch hoặc ngôn ngữ của người gặp. Tin tuyển cũ của CHAGEE Vietnam cho trợ lý kiêm phiên dịch của GM yêu cầu Trung–Anh. JD DTC yêu cầu Anh–Việt. Chuẩn bị tiếng Anh làm phương án chính, kiểm thư mời hoặc hỏi HR ngôn ngữ nếu còn kịp. [Tin trợ lý/phiên dịch GM](https://vn.linkedin.com/jobs/view/executive-assistant-interpreter-a214706-at-chagee-vietnam-4059476574) · [Yêu cầu ngôn ngữ của JD DTC](https://www.linkedin.com/jobs/view/4474677032)
+
+Nếu có phiên dịch, hướng câu trả lời tới GM và dừng sau một đến hai câu trọn ý. Mở bằng kết quả hoặc việc trực tiếp phụ trách. Giải thích Zalo một lần là ứng dụng nhắn tin phổ biến tại Việt Nam, rồi dùng từ dễ hiểu như `second purchase`, `voucher redemption` và `orders picked up in store`. Khi cần xác nhận ý, hỏi “When you say growth, do you mean more members, more repeat orders, or more sales through the app?”
+
+Một câu hỏi chốt cho GM: “What would you most want this person to improve in the first 90 days? And what could the Vietnam team change locally to make that happen?”
+
+### Dữ kiện mới để dùng khi GM hỏi về thị trường
+
+Báo cáo Q3 công bố ngày 30/11. GMV ngoài Greater China tăng từ 504,0 lên 615,8 triệu RMB so với Q2. GMV cùng cửa hàng vẫn thấp hơn cùng kỳ 2,7%, mức giảm thu hẹp từ 15,1% ở Q2. Báo cáo Q3 ghi hội viên hoạt động Trung Quốc đại lục là 55,4 triệu và dùng 47,1 triệu Q2 làm mốc so sánh cho thị trường này. Có thể dùng xu hướng cùng cửa hàng để hỏi GM Việt Nam ưu tiên đơn đầu hay mua lại. Báo cáo tập hợp các thị trường và chưa cung cấp KPI DTC riêng cho Việt Nam. [Kết quả Q3/2026](https://investor.chagee.com/news-releases/news-release-details/chagee-announces-third-quarter-2026-unaudited-financial-results)
+
 ## Vòng 1 trực tiếp với GM và HR Manager Việt Nam
 
 **14:00 thứ Tư, 02/12/2026, giờ Việt Nam.** Mốc và thành phần theo cập nhật của Haji sau cuộc gọi 27/11. Cần đối chiếu thư mời về địa chỉ, tên người gặp và ngôn ngữ trao đổi. [Trao đổi sau cuộc gọi](memory/conversations/2026-11-27.md#L413)
@@ -66,7 +120,7 @@ Việc trước 02/12 là chuẩn bị cho vòng 1. Khi có lịch vòng 2, xác
 
 CHAGEE thành lập năm 2017, định vị trà pha tươi cao cấp, với dòng chủ lực tại Việt Nam là trà sữa tươi nguyên lá. Website Việt Nam liệt kê 22 địa điểm ở TP.HCM, gồm cả một địa điểm gắn nhãn Signing Store. Dùng con số như số mục trên website tại ngày kiểm, chưa xác nhận tình trạng từng địa điểm. [Danh mục sản phẩm](https://vn.chagee.com/vn/vi/product) · [Danh sách cửa hàng](https://vn.chagee.com/vn/vi/stores)
 
-Tính đến 30/06/2026, tập đoàn có 7.639 cửa hàng. Q2/2026, GMV ngoài Greater China đạt 504 triệu RMB, tăng 114,3% cùng kỳ, trong khi GMV nhóm cửa hàng so sánh được ở các thị trường này giảm 15,1%. Hội viên hoạt động tập đoàn giảm từ 50,0 triệu Q1 xuống 47,1 triệu Q2. Bức tranh đặt ra câu hỏi về chất lượng tăng trưởng tại cửa hàng hiện hữu khi mạng lưới mở rộng. Số liệu Việt Nam và tỷ trọng đơn app chưa được xác minh. Q3 dự kiến công bố 30/11. [Kết quả Q2](https://investor.chagee.com/news-releases/news-release-details/chagee-announces-second-quarter-2026-unaudited-financial-results) · [Lịch Q3](https://investor.chagee.com/news-releases/news-release-details/chagee-announce-third-quarter-2026-financial-results-november-30)
+Tính đến 30/06/2026, tập đoàn có 7.639 cửa hàng. Q2/2026, GMV ngoài Greater China đạt 504 triệu RMB, tăng 114,3% cùng kỳ, trong khi GMV nhóm cửa hàng so sánh được ở các thị trường này giảm 15,1%. Báo cáo Q2 nêu hội viên hoạt động giảm từ 50,0 triệu ở Q1 xuống 47,1 triệu ở Q2. Báo cáo Q3 xác định 47,1 triệu là mốc Trung Quốc đại lục dùng để so với Q3. [Kết quả Q3](https://investor.chagee.com/news-releases/news-release-details/chagee-announces-third-quarter-2026-unaudited-financial-results) Bức tranh đặt ra câu hỏi về chất lượng tăng trưởng tại cửa hàng hiện hữu khi mạng lưới mở rộng. Số liệu Việt Nam và tỷ trọng đơn app chưa được xác minh. Q3 dự kiến công bố 30/11. [Kết quả Q2](https://investor.chagee.com/news-releases/news-release-details/chagee-announces-second-quarter-2026-unaudited-financial-results) · [Lịch Q3](https://investor.chagee.com/news-releases/news-release-details/chagee-announce-third-quarter-2026-financial-results-november-30)
 
 DTC trong JD là vận hành app, hội viên và các kênh thương hiệu dùng để tiếp cận lại khách trực tiếp, đồng thời kết nối online và cửa hàng. App mô tả đặt trước, thanh toán, nhận tại cửa hàng, tích điểm, đổi thưởng và lên hạng. Một ví dụ địa phương đã công bố là quét QR trên thẻ, lấy mã, nhập voucher trong app. HighlandsĐI cũng có đặt trước và quyền lợi thành viên. Phúc Long công bố ghi nhận điểm khi mua tại quầy qua thẻ hoặc mã thành viên, và tích tự động cho đơn online đủ điều kiện. Câu hỏi cạnh tranh là khách có lý do gì để tiếp tục đặt trực tiếp sau lần đầu, và trải nghiệm tại quầy có đủ thuận tiện để họ duy trì thói quen đó không. [App CHAGEE](https://apps.apple.com/vn/app/chagee/id6502439682) · [Truyền thông CHAGEE VN](https://vn.chagee.com/vn/vi/media-centre) · [HighlandsĐI](https://www.highlandscoffee.com.vn/vn/app-thanh-vien-highlandsdi-chinh-thuc-ra-mat.html) · [Phúc Long Rewards](https://phuclong.com.vn/hoi-vien/faq)
 

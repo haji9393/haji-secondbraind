@@ -1,0 +1,65 @@
+{
+ "version": 1,
+ "skills": {
+  "haji-writing": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "haji-career": {
+   "learned": [],
+   "shown": 9,
+   "used": 0
+  },
+  "haji-travel": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "insider-cs": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "market-research": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "data-analytics": {
+   "learned": [],
+   "shown": 5,
+   "used": 0
+  },
+  "query-wiki": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "html-to-webcake": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "security-audit": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "javis-builder": {
+   "learned": [],
+   "shown": 2,
+   "used": 0
+  },
+  "marketing-content": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  },
+  "marketing-strategy": {
+   "learned": [],
+   "shown": 1,
+   "used": 0
+  }
+ }
+}

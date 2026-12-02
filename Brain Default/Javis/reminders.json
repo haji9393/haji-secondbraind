@@ -108,7 +108,28 @@
       "result": "Việc nền \"Viết lại CV Zalo Head of Business, Open Platform\" đã chạy xong nhưng dừng ở bước **cần chốt lại brief**, nên **chưa có deck v3 và chưa có link Slides mới**.\n\nMình đối chiếu với nguồn và thấy lỗi của v2 nằm ở brief: công việc của bạn bị kể theo khung Customer Success/CRM, xếp theo client và chiến dịch. Đây là góc định vị mới đang chờ bạn duyệt, giữ nguyên văn:\n\n\"Haji là người làm business cho một nền tảng đa sản phẩm ở thị trường đi đầu: đọc nhu cầu từng ngành, biến nhu cầu chung thành sản phẩm hoặc tính năng mới, đưa sản phẩm mới ra thị trường Việt Nam thường là trước tiên, và chịu trách nhiệm kết quả để doanh nghiệp ở lại và mở rộng. CV kể theo vòng đời sản phẩm nền tảng (insight ngành, sản phẩm, GTM, adoption và giá trị cho merchant và người dùng cuối, tái ký và mở rộng), mỗi khối dẫn bằng một sản phẩm hoặc năng lực nền tảng, client chỉ đứng dưới làm minh chứng.\"\n\nSo với v2 có 3 thay đổi chính:\n- Kể theo các sản phẩm nền tảng bạn đưa ra thị trường. Tên client chuyển xuống làm minh chứng.\n- Mở đầu bằng số cấp nền tảng: từ 2 lên 40+ sản phẩm (tính toàn cầu), ARR Việt Nam tăng 4,3x, renewal 80%+, NRR 95%+.\n- Bỏ khung Mandate/Approach/Impact, đổi font và bố cục mới, không chép deck KFC nữa.\n\nĐể viết v3, bạn cần chốt mấy điểm này:\n1. Duyệt góc trên hoặc sửa lại.\n2. Kể 3-5 sản phẩm hay tính năng Insider bạn đã đưa ra thị trường Việt Nam (ngoài Smart Recommendation và Zalo ZNS + Mini App), kèm phần việc bạn làm với mỗi cái.\n3. Headline giữ \"PLATFORM GROWTH & ECOSYSTEM LEADER | VALUE FOR MERCHANTS & USERS\" hay đổi sang \"PLATFORM BUSINESS & ECOSYSTEM GROWTH | NEW PRODUCTS MERCHANTS ADOPT, USERS VALUE\".\n4. CV này có nêu tên Golf House không.\n5. Dòng về việc dẫn dắt 3 CSM để ở trang 1, trang 2 hay bỏ hẳn.\n6. Bạn lên Lead vào tháng 03/2022 hay 06/2022. Nếu chưa chốt thì CV chỉ ghi năm.\n\nBạn trả lời các ý trên là mình viết v3 trên một mẫu mới hẳn.",
       "error": "",
       "last_slot": 1795682650.152728
+    },
+    {
+      "id": "r_9112d44672",
+      "text": "Nếu chưa nhận được kết quả phỏng vấn vòng 2 vị trí DTC tại CHAGEE, nhắn HR hỏi cập nhật.",
+      "mode": "notify",
+      "due_at": 1797411600.0,
+      "chat_id": "web:ce91cfe2f74e4774aa3d4dbbf726d2ae",
+      "repeat_min": 0,
+      "cron": "",
+      "script": "",
+      "label": "CHAGEE - Theo dõi kết quả vòng 2",
+      "status": "pending",
+      "muc_quyen": "full",
+      "remember_last": false,
+      "speak": false,
+      "call": false,
+      "created_by": "javis_schedule",
+      "created_at": 1796198139.660658,
+      "fired_at": 0.0,
+      "result": "",
+      "error": ""
     }
   ],
-  "updated": 1796180747.596992
+  "updated": 1796198139.6610298
 }

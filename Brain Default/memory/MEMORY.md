@@ -38,4 +38,4 @@
 - [Đội 10 agent](facts/haji-doi-agent-10-vai-2026-11.md) - 4 đầu mối dự án và 6 vai chuyên môn, chốt 26/11/2026
 - [Lương gần nhất ở Insider: 92-95tr gross/tháng](facts/haji-luong-gan-nhat-insider.md) - Haji xác nhận 26/11/2026, dùng làm mốc khi đàm phán lương
 - [CV làm bằng Google Slides, chưa xuất PDF](facts/cv-lam-bang-google-slides.md) - Copy deck CV mới nhất trên Drive, gửi link, chỉ xuất PDF khi Haji xác nhận, tối đa 30 phút.
-- [Trợ giảng giải thích thẳng](facts/haji-tro-giang-giai-thich-thang.md) - học khóa online: giải thích rõ từng câu kể cả quiz, không đánh đố
+- [Trợ giảng giải thích thẳng](facts/haji-tro-giang-giai-thich-thang.md) - học khóa online: giải thích thẳng kể cả quiz; bài mới chỉ ghi sổ, giảng và hỏi khi Haji nói "ôn bài"
