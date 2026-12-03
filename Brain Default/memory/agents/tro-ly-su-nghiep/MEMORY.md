@@ -11,3 +11,6 @@
 - Khi nghiệm thu vị trí tệp Drive, lưu ID tệp, trường Parents, tên và ID thư mục, rồi đối chiếu bằng danh sách tệp trong thư mục đích.
 - Khi chỉ đạo mới của Haji (vd kho dữ kiện mục E8) mâu thuẫn với Red List, theo chỉ đạo mới hơn kèm điều kiện viết an toàn, ghi rõ mâu thuẫn vào bàn giao và xin Haji sửa Red List, để vòng kiểm sự thật không chấm Chặn nhầm.
 - Khi Drive trả 403 appNotAuthorizedToFile cho ứng dụng Javis, kiểm canEdit qua kết nối Google Drive của claude.ai; nếu true thì bàn giao ghi đè qua kết nối đó thay vì dừng chờ cấp quyền.
+- Trước khi đặt câu hỏi về mốc thời gian cho Haji, đối chiếu với timeline đã khóa ở evidence bank mục B, vì câu hỏi có thể đã có đáp án hoặc mâu thuẫn với kho.
+- Sau khi thay chữ trên Slides, luôn xem ảnh từng trang vì Summary có thể tràn dòng và đè lên cột bên dưới dù dữ liệu chữ đọc lại vẫn đúng; lấy độ dài ký tự của bản nền làm trần khi rút gọn.
+- Drive list_file_revisions chỉ trả ID số, không trả revisionId của Slides; để đối chiếu revision đã kiểm, đọc trường revisionId qua Slides read_presentation.

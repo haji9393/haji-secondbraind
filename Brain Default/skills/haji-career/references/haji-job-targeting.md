@@ -89,23 +89,23 @@ ATS chỉ loại tự động qua: knockout questions, hard filter, file không 
 | 09/2026 | The CrownX | Product (Retail Digitalization) | Product | ? | ? | 5.5, Title gap |
 | 10/2026 | Vinamilk | Trưởng ban QLDA Chuyển đổi số (PMO, B2B) | Transformation | ? | ? | `CV_PHUONG HOANG_Digital Transformation_Vinamilk.pdf` |
 | 10/2026 | ShopBack | Regional CRM Manager | CRM | ? | ? | `CV_Phuong Hoang_Apply for Shopback.pptx` |
-| 10/2026 | AIA Vietnam | Senior Manager, Customer Solutions & Business Enablement | CX/Transformation | Portal ATS | Chưa phản hồi | CV thế hệ cũ; tên + chức danh chung dòng; bullet dài |
+| 10/2026 | AIA Vietnam | Senior Manager, Customer Solutions & Business Enablement | CX/Transformation | Portal ATS | Silent | CV thế hệ cũ; tên + chức danh chung dòng; bullet dài |
 | 10/2026 | Chubb Vietnam | Senior Manager, Digital Projects | Transformation | Portal ATS | Chưa phản hồi | CV thế hệ cũ, chạm Red List; không dùng lại |
 | 10/2026 | TVHs (Thanh Vinh Holdings) | CRM & Retention Manager | CRM | ? | ? | `CV_Phuong Hoang_Apply for Thanh Vinh Holdings` |
-| 10/2026 | YouNet Media | Vice Business Head | CS / Client Partnership | Referral | Đã gặp quản lý tuyển dụng, đã gửi tin nhắc cho chị Linh (xác nhận 25/11/2026) | Benchmark văn phong experience |
+| 10/2026 | YouNet Media | Vice Business Head | CS / Client Partnership | Referral | Đã gặp quản lý tuyển dụng. YouNet đề nghị vị trí cấp thấp hơn và Haji đã từ chối. | Benchmark văn phong experience |
 | 10/2026 | Crescent Mall | CRM / Loyalty | CRM | ? | ? | `Phuong_Hoang_CRM_Loyalty_Crescent_Mall` |
 | 10/2026 | Be Group | Demand Growth | CRM / Growth | ? | ? | `Phuong_Hoang_Demand_Growth_Be_Group` |
 | 10/2026 | Phuc Long | Head of Digital Transformation (báo cáo COO) | Transformation | LinkedIn | Chưa phản hồi (nộp 23/10) | 2 cột, product mindset |
-| 10/2026 | ILA | Head of Customer Experience | CX | ? | Đã nộp, chưa phản hồi. Haji ghi nhận tình trạng tương tự Merap (25/11/2026) | ILA vừa mua Insider: ưu tiên CX technology |
+| 10/2026 | ILA | Head of Customer Experience | CX | ? | Đã nộp, không phản hồi | ILA vừa mua Insider: ưu tiên CX technology |
 | 11/2026 | Home Credit Vietnam | CVM | CRM / CVM | LinkedIn | Chờ phản hồi | Nộp lần đầu 29/11/2026 (CV ATS v1.3), đã InMail job poster. Bản CV làm từ 10/2026 chưa nộp (Haji xác nhận 29/11/2026) |
 | 30/11/2026 | Binance | Growth & Campaign Manager - SEA | CRM / Growth | Portal Binance | Chờ phản hồi | Capability 7 / Direction 6,5. Haji xác nhận ngày nộp 30/11/2026. [Hồ sơ cơ hội](projects/career/co-hoi/binance-growth-campaign-manager-sea.md) |
 | ? | Generali Vietnam | Customer Experience Associate Manager | CX/BFSI | ? | Đã nộp, chưa có phản hồi (Haji xác nhận 24/11/2026) | 9 / 8 |
-| ? | AIA Vietnam | Agency Growth and Transformation, Senior Lead | Transformation/BFSI | ? | Đã nộp, chưa có phản hồi (Haji xác nhận 24/11/2026) | 8 / 8; JR-64554 |
+| ? | AIA Vietnam | Agency Growth and Transformation, Senior Lead | Transformation/BFSI | ? | Silent | 8 / 8; JR-64554 |
 | ? | EY | Manager, Business Transformation (HCMC) | Transformation | ? | Đã nộp, chưa có phản hồi (Haji xác nhận 24/11/2026) | 7 / 8; 1724917 |
-| ? | AIA Vietnam | Head of Agency Digital Platforms | Transformation/BFSI | ? | Đã nộp, chưa có phản hồi (Haji xác nhận 24/11/2026) | 6 / 9; JR-66079 |
-| ? | TBS Retail | CRM Lead | CRM / Loyalty | ? | Đã nộp, chưa có phản hồi (Haji xác nhận 24/11/2026) | 8 / 7 |
-| ? | Adjust | Customer Success Manager | Customer Success | ? | Đã nộp, chưa có phản hồi (Haji xác nhận 24/11/2026) | 8 / 6 |
-| ? | Merap | Head of Customer-Centric Transformation & Governance | CX / Transformation | VietnamWorks | Nhà tuyển dụng đã mở CV, chưa phản hồi (Haji xác nhận 25/11/2026) | 7 / 9 |
+| ? | AIA Vietnam | Head of Agency Digital Platforms | Transformation/BFSI | ? | Silent | 6 / 9; JR-66079 |
+| ? | TBS Retail | CRM Lead | CRM / Loyalty | ? | Silent | 8 / 7 |
+| ? | Adjust | Customer Success Manager | Customer Success | Chưa có | Chưa nộp (Haji xác nhận) | 8 / 6 |
+| ? | Merap | Head of Customer-Centric Transformation & Governance | CX / Transformation | VietnamWorks | Nhà tuyển dụng đã mở CV, không phản hồi | 7 / 9 |
 
 Mỗi lần nộp mới: thêm 1 dòng đủ cột (kênh, ngày nộp, điểm, kết quả, ngày phản hồi). Ô "?" cần Haji bổ sung.
 

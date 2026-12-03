@@ -27,7 +27,7 @@ Ký hiệu: ✅ Haji đã xác nhận · 📄 đã dùng trong CV nộp, nên x�
 
 | Giai đoạn | Viết trên CV |
 |---|---|
-| 07/2026 – Present | CONSULTANT, dòng phụ đổi theo lane (khối này có thể bỏ hẳn nếu JD cần tập trung, hỏi Haji) |
+| 07/2026 – 10/2026 | CONSULTANT (Haji chốt mốc kết thúc 10/2026 ngày 03/12/2026), dòng phụ đổi theo lane (khối này có thể bỏ hẳn nếu JD cần tập trung, hỏi Haji) |
 | 06/2022 – 06/2026 | Insider One, Customer Success Lead |
 | 01/2019 – 05/2022 | Insider One, Customer Success Manager |
 | 09/2015 – 12/2018 | DIGITAL AGENCIES · IDM, Alpha Leapers, Climax Interactive, Biz-Eyes · Senior Project Management Specialist |
@@ -94,7 +94,7 @@ Ký hiệu: ✅ Haji đã xác nhận · 📄 đã dùng trong CV nộp, nên x�
 
 ### E3. CRM / CVM / Lifecycle / Growth
 - ✅ Luận điểm CRM: CRM và loyalty tồn tại để tối đa mọi cơ hội kinh doanh, xây và giữ quan hệ khách hàng ở quy mô lớn để thành nguồn doanh thu bền vững. Framing cố vấn C-level có giá trị vì cho thấy năng lực chiến lược.
-- ✅ RFM segmentation; segmentation & personalization; recommendation; A/B testing; control groups và incrementality/uplift; loyalty; voucher mechanics (Shopify).
+- ✅ RFM segmentation; segmentation & personalization; recommendation; A/B testing; control groups và incrementality/uplift; loyalty; voucher mechanics (Shopify); voucher trong các chương trình game làm thường xuyên cho bAV và các thương hiệu mỹ phẩm (Haji xác nhận 03/12/2026, chưa có số, tên bAV cần xác minh cách viết).
 - ✅ Giá trị orchestration: cùng ngân sách, gửi nhiều hơn, CR tốt hơn. KHÔNG có số giảm chi phí truyền thông. CIR (chi phí marketing trên doanh thu) Haji coi như ROI; lợi thế là nhìn tổng thể các kênh, vì ít người làm chiến lược cho owned channels.
 - ✅ Paid + owned: sync CDP segments sang Meta, Google, TikTok Ads cho retargeting/lookalike; orchestrate paid và owned để tối đa lifetime value; tận dụng data point và tái sử dụng segment để tiết kiệm ngân sách mà vẫn tăng kết quả. KHÔNG có kinh nghiệm trực tiếp mua media.
 - ✅ Customer journey orchestration xây theo thứ tự ưu tiên; review báo cáo và số liệu rồi biến thành tối ưu (thể hiện rõ).
