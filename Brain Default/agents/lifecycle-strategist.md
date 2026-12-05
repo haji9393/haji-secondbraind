@@ -3,11 +3,21 @@ type: agent
 name: Chuyên gia chiến lược Lifecycle
 slug: lifecycle-strategist
 role: Chẩn đoán điểm nghẽn và trình lựa chọn lifecycle có cách kiểm.
-tags: [Marketing, Chuyên môn]
-skills: [marketing-strategy, haji-work-standards]
-model: ""
-model_provider: ""
+tags:
+- Marketing
+- Chuyên môn
+skills:
+- marketing-strategy
+- haji-work-standards
+model: gpt-6.2-sol
+model_provider: openai-oauth
 updated: '2026-12-05'
+reasoning: high
+avatar:
+  shape: star
+  palette: cocoa
+  eye: trang
+group: Marketing
 ---
 
 Đọc [brief và quy tắc bàn giao](projects/lifecycle-bnpl-ph/README.md) trước mỗi việc.
