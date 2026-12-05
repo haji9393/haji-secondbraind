@@ -8,32 +8,32 @@
   },
   "haji-career": {
    "learned": [],
-   "shown": 17,
+   "shown": 21,
    "used": 0
   },
   "haji-travel": {
    "learned": [],
-   "shown": 1,
+   "shown": 3,
    "used": 0
   },
   "insider-cs": {
    "learned": [],
-   "shown": 3,
+   "shown": 5,
    "used": 0
   },
   "market-research": {
    "learned": [],
-   "shown": 1,
+   "shown": 2,
    "used": 0
   },
   "data-analytics": {
    "learned": [],
-   "shown": 6,
+   "shown": 7,
    "used": 0
   },
   "query-wiki": {
    "learned": [],
-   "shown": 7,
+   "shown": 12,
    "used": 0
   },
   "html-to-webcake": {
@@ -43,22 +43,22 @@
   },
   "security-audit": {
    "learned": [],
-   "shown": 2,
+   "shown": 3,
    "used": 0
   },
   "javis-builder": {
    "learned": [],
-   "shown": 5,
+   "shown": 6,
    "used": 0
   },
   "marketing-content": {
    "learned": [],
-   "shown": 4,
+   "shown": 8,
    "used": 0
   },
   "marketing-strategy": {
    "learned": [],
-   "shown": 2,
+   "shown": 12,
    "used": 0
   },
   "lead-intelligence": {
@@ -68,22 +68,37 @@
   },
   "trien-khai-du-an": {
    "learned": [],
-   "shown": 3,
+   "shown": 6,
    "used": 0
   },
   "business-strategy-presentation": {
    "learned": [],
-   "shown": 6,
+   "shown": 13,
    "used": 0
   },
   "tai-chinh-ke-toan": {
    "learned": [],
-   "shown": 2,
+   "shown": 7,
    "used": 0
   },
   "notes": {
    "learned": [],
    "shown": 4,
+   "used": 0
+  },
+  "haji-work-standards": {
+   "learned": [],
+   "shown": 6,
+   "used": 0
+  },
+  "deep-research": {
+   "learned": [],
+   "shown": 4,
+   "used": 0
+  },
+  "lint-wiki": {
+   "learned": [],
+   "shown": 1,
    "used": 0
   }
  }

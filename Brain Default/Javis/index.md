@@ -2,7 +2,7 @@
 
 > Tự sinh từ file - ĐỪNG sửa tay. Chỉ mục mọi năng lực của Javis trong brain này để bất kỳ AI/engine đọc 1 chỗ là hiểu Javis làm được gì. Song song `wiki/index.md` (tri thức).
 
-**Tổng quan:** 10 agents · 27 skills · 12 workflows (6 bật) · 0 loops (0 bật) · 30 plugins (29 chạy)
+**Tổng quan:** 13 agents · 27 skills · 13 workflows (6 bật) · 0 loops (0 bật) · 30 plugins (29 chạy)
 
 ## Agents
 - **Người nghiên cứu** (`agency-research-synthesist`) - Quét rộng thị trường, công ty, đối thủ và xu hướng, rồi đọc sâu nguồn gốc để nói rõ bằng chứng thật sự ủng hộ điều gì. · model gemini-2.5-pro · skills: deep-research, market-research, query-wiki · tags: Chuyên môn, Nghiên cứu
@@ -12,6 +12,9 @@
 - **Copywriter** (`copywriter`) - Viết và hoàn thiện chữ cho cả 4 dự án: hồ sơ Career, bài Solo Expert, proposal, deck, email, landing và bài mạng xã hội · model gpt-6.2-astra · skills: haji-writing, haji-work-standards, haji-career, business-strategy-presentation, marketing-content · tags: Chuyên môn, Nội dung
 - **Designer** (`designer`) - Làm sau Copywriter: biến bản chữ đã duyệt thành deck, one-pager, ảnh mạng xã hội, trang HTML · model gpt-6.2-sol · skills: insider-cs, html-to-webcake · tags: Chuyên môn, Thiết kế
 - **Javis Core** (`javis-core`) - Trợ lý hệ thống nhận báo cáo và hỗ trợ công việc trong brain này.
+- **Phụ trách triển khai CRM Lifecycle** (`lifecycle-crm-implementation`) - Chuyển journey thành đặc tả vận hành có ca kiểm thử và điều kiện dừng. · skills: marketing-strategy, haji-work-standards · tags: Marketing, Vận hành, Chuyên môn
+- **Kiểm toán dữ liệu Lifecycle** (`lifecycle-data-auditor`) - Tái lập số, kiểm logic SQL, cohort và phép đo tác động. · skills: data-analytics, haji-work-standards · tags: Dữ liệu, Chuyên môn
+- **Chuyên gia chiến lược Lifecycle** (`lifecycle-strategist`) - Chẩn đoán điểm nghẽn và trình lựa chọn lifecycle có cách kiểm. · skills: marketing-strategy, haji-work-standards · tags: Marketing, Chuyên môn
 - **Người phản biện độc lập** (`nd-kiem-chung`) - Đọc brief và nguồn trước, rồi soi bản nháp, kế hoạch hay hồ sơ để tìm chỗ sai, chỗ thiếu bằng chứng và chỗ sẽ hỏng. · model claude-sonnet-5-5 · skills: haji-work-standards, deep-research, haji-writing · tags: Chuyên môn, Phản biện
 - **Trưởng dự án Ruby** (`tro-ly-ceo`) - Đầu mối dự án Ruby Bãi Kem: giữ phạm vi đã duyệt, lập kế hoạch triển khai, điều phối CFO và trình Haji điểm cần chốt · model claude-opus-5-5 · skills: trien-khai-du-an, tai-chinh-ke-toan, haji-work-standards, business-strategy-presentation · tags: Đầu mối, Ruby Bãi Kem, Dự án
 - **Trợ lý sự nghiệp** (`tro-ly-su-nghiep`) - Giúp Haji chọn cơ hội, chuẩn bị hồ sơ, phỏng vấn và bài tập tuyển dụng, rồi chốt bước tiếp theo cho từng vị trí. · model opus · skills: haji-career, haji-work-standards, deep-research, business-strategy-presentation, data-analytics · tags: Sự nghiệp, Cá nhân
@@ -42,7 +45,7 @@
 - **HTML sang Webcake** (`html-to-webcake`) - Chuyển trang HTML thành file .pke mở được trong trình dựng Webcake, giữ đúng màu, cỡ chữ, ảnh và bố cục của bản gốc.
 - **insider-cs** (`insider-cs`) - Quản trị khách hàng, xử lý thuê bao và hoàn tiền, trích và đối soát dữ liệu, làm sạch file xuất, lập báo cáo tháng và dựng deck Insider.
 - **marketing-content** (`marketing-content`) - Viết nội dung marketing đa kênh (blog, social, newsletter, landing, PR, case study), chuỗi email và duyệt nội dung theo brand voice.
-- **marketing-strategy** (`marketing-strategy`) - Chiến lược và đo lường marketing: brief chiến dịch, phân tích đối thủ, báo cáo hiệu quả kèm đề xuất tối ưu, audit SEO.
+- **marketing-strategy** (`marketing-strategy`) - Chiến lược và đo lường marketing: brief chiến dịch, lifecycle/CRM cho BFSI và BNPL, KPI benchmark, đối thủ, báo cáo hiệu quả, audit SEO.
 ### Nội dung
 - **Kế hoạch kinh doanh & thuyết trình chiến lược** (`business-strategy-presentation`) - Thẩm định ý tưởng sản phẩm hoặc dịch vụ, lập kế hoạch kinh doanh và trình C-level với bằng chứng, phương án và mô hình tài chính nhất quán.
 - **haji-writing** (`haji-writing`) - Viết post LinkedIn đúng giọng Haji (Việt, Anh, song ngữ) và gọt văn hết mùi AI mà không đổi ý. Dùng cho bài chuyên môn, thương hiệu cá nhân.
@@ -66,6 +69,7 @@
 - **LinkedIn - Sản xuất tuần** (`li-san-xuat-tuan`) - off · 2 bước [copywriter -> nd-kiem-chung] · Viết bài giúp độc giả hiểu cách Haji nhìn một quyết định CX, CRM hoặc AI theo góc đã duyệt.
 - **LinkedIn - Soi đối thủ** (`li-soi-doi-thu`) - off · 2 bước [agency-research-synthesist -> agency-research-synthesist] · Đối chiếu tác giả cùng chủ đề để tìm luận điểm khác biệt và khoảng trống có bằng chứng.
 - **LinkedIn - Thí nghiệm và tối ưu** (`li-toi-uu-tuan`) - off · 3 bước [agency-support-analytics-reporter -> agency-research-synthesist -> cmo] · Review tín hiệu định vị sau 7 ngày, ghi quyết định và chuyển câu hỏi về Radar, chiến lược tháng.
+- **Lifecycle - Mục tiêu ra journey (kèm kiểm luật nước sở tại)** (`lifecycle-muc-tieu-ra-journey`) - off · 4 bước [cmo -> agency-research-synthesist -> nd-kiem-chung -> cmo] · Biến mục tiêu kinh doanh thành journey lifecycle có nguồn, rồi bắt buộc kiểm luật và chính sách nước sở tại trước go-live khi áp playbook sang thị trường khác Việt Nam.
 ### Marketing Linkedin
 - **LinkedIn - Họp biên tập nhóm Marketing** (`li-ban-bien-tap`) - active · 5 bước [cmo -> agency-research-synthesist -> copywriter -> cmo -> cmo] · Nhóm Marketing Linkedin nhận một đề mở, nghiên cứu LinkedIn và Substack, phát triển luận điểm và trình Haji chọn góc.
 ### Sự nghiệp
@@ -108,5 +112,5 @@ _(chưa có)_
 - **Đọc video YouTube** (`youtube-read`) - bundled/chạy · tools: javis_youtube_read · Đọc lời thoại (phụ đề) của video YouTube từ link để tóm tắt. Tự đổi qua 6 kiểu trình phát rồi tới yt-dlp khi YouTube chặn máy chủ. Không cần đăng nhập, không cần API key.
 
 ## Cờ sức khoẻ
-- Agent chưa workflow nào dùng: cfo, designer, javis-core, tro-ly-ceo
+- Agent chưa workflow nào dùng: cfo, designer, javis-core, lifecycle-crm-implementation, lifecycle-data-auditor, lifecycle-strategist, tro-ly-ceo
 - Skill đang tắt: benchmark-methodology, competitive-platform-analysis, competitive-report-structure, council, exa-search, product-lens
