@@ -3,7 +3,7 @@
  "skills": {
   "haji-writing": {
    "learned": [],
-   "shown": 5,
+   "shown": 6,
    "used": 0
   },
   "haji-career": {
@@ -13,7 +13,7 @@
   },
   "haji-travel": {
    "learned": [],
-   "shown": 3,
+   "shown": 4,
    "used": 0
   },
   "insider-cs": {
@@ -28,7 +28,7 @@
   },
   "data-analytics": {
    "learned": [],
-   "shown": 7,
+   "shown": 8,
    "used": 0
   },
   "query-wiki": {
@@ -58,12 +58,12 @@
   },
   "marketing-strategy": {
    "learned": [],
-   "shown": 12,
+   "shown": 13,
    "used": 0
   },
   "lead-intelligence": {
    "learned": [],
-   "shown": 6,
+   "shown": 8,
    "used": 0
   },
   "trien-khai-du-an": {
@@ -73,12 +73,12 @@
   },
   "business-strategy-presentation": {
    "learned": [],
-   "shown": 13,
+   "shown": 14,
    "used": 0
   },
   "tai-chinh-ke-toan": {
    "learned": [],
-   "shown": 7,
+   "shown": 8,
    "used": 0
   },
   "notes": {
@@ -88,7 +88,7 @@
   },
   "haji-work-standards": {
    "learned": [],
-   "shown": 6,
+   "shown": 7,
    "used": 0
   },
   "deep-research": {
