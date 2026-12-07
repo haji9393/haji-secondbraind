@@ -1,0 +1,15 @@
+# PayLa Q1 · Đề cương chiến lược phút 10
+
+**Haji cần chốt** mức cam kết cho cohort tháng 1, mốc khóa số và thứ tự đầu tư. Baseline theo đề là 34%. Mục tiêu 45% trong handover cần thêm 11 điểm phần trăm (pp), tương đương khoảng 2.200 khách repeat trên 20.000. Giả định làm việc là cohort gồm toàn bộ khách có giao dịch BNPL hợp lệ đầu tiên trong tháng 1/2027. Hành vi đích là hoàn tất giao dịch hợp lệ thứ hai trong 60 ngày kể từ giao dịch đầu, tính cả khách không tiếp cận được. Báo sơ bộ ngày 31/3 với mẫu số đã đủ 60 ngày và số khách còn thiếu kỳ theo dõi. Khóa số toàn cohort từ 1/4, sau khi đủ dữ liệu.
+
+**Ưu tiên onboarding và nhắc kỳ đầu. Chỉ đưa voucher vào thử nghiệm giới hạn.**
+
+1. **Onboarding D0–D14.** Gợi ý cách dùng PayLa sau giao dịch đầu cho nhóm đủ điều kiện, chưa repeat và chưa mở lại app tại mốc kích hoạt. 26,4% không mở lại là quan sát. Thiếu hướng dẫn là giả thuyết. Test tháng 10 cho **+3,5 pp trên mẫu thử** (300/800 so với 272/800, KTC 95% khoảng −1,2 đến +8,2 pp). Cần kiểm hiệu ứng trên đúng tệp và kênh của T1 trước khi quy ra toàn cohort.
+2. **Nhắc kỳ đầu D−3/D−1.** Nhắm người có lịch auto-debit GCash kỳ đầu, hướng dẫn kiểm tra số dư và bỏ lượt nhắc khi đã trả. **Khoảng +1,1 pp toàn cohort theo kịch bản**, lấy 7,9% bị khóa × 30% giảm lỗi lịch sử × 60% thử lại × 77% duyệt làm đại diện. Cần kiểm khoản tránh khóa có thực sự dẫn tới giao dịch thành công trong D60 và approval của chính nhóm này.
+3. **Phương án cạnh tranh là voucher ₱100 cho khách đã xem nhưng chưa mua**, nếu ưu đãi giải được rào cản và tạo lãi tăng thêm. Tín hiệu tháng 9 là **+6 pp trên mẫu thử**, chưa rõ mẫu số, kỳ đo và mức chuyển sang T1. Ví dụ nếu 20.000 khách cùng có mức tăng 34% → 40% và cả 8.000 khách repeat đều redeem, chi ₱800.000 so với ₱768.000 doanh thu gộp tăng thêm trong 12 tháng, trước credit loss và chi phí kênh.
+
+Hoãn sửa gốc auto-debit vì cần 3 sprint, Q1 có 1. Giữ nguyên chính sách duyệt tín dụng. Giữ voucher đại trà ngoài Q1 vì chi phí có thể ăn hết phần tăng thêm. Đọc uplift của gói so với holdout chung, quy hiệu ứng theo tỷ trọng tệp và tránh cộng chồng ba con số.
+
+**Mốc phản hồi đề xuất.** Đến 9/12, Kiểm toán xác nhận mốc vào cohort, mẫu số và kỳ đo hai test, lập đối chứng theo user và đo repeat D60 cùng chi phí, redeem và tổn thất tăng thêm. Đến 11/12, Triển khai CRM và Ops xác nhận dữ liệu kỳ nợ, độ mới, consent theo kênh, quy tắc loại trừ và ca thử đúng/sai tệp. Trước khi khuyến nghị launch hoặc scale, đối chiếu từng ID trong tệp, kiểm mẫu dry-run đạt mọi ca rủi ro và đọc log pilot so với danh sách dự kiến. Đến 14/12, Risk và Finance đề xuất ngưỡng nợ xấu và lợi ích ròng để Haji chốt trước test. Legal/Compliance xác nhận kênh và nội dung tại Philippines bằng văn bản trước go-live. Haji quyết định triển khai và mở rộng.
+
+Nguồn dữ kiện PayLa là đề #1194. Quyền tham vấn theo quyết định #1189. Khung thiết kế theo [brief dự án](../../projects/lifecycle-bnpl-ph/README.md), [ROAD/PSAT](../../skills/marketing-strategy/references/lifecycle-strategy.md) và [phễu BNPL](../../skills/marketing-strategy/references/bfsi-lifecycle-theo-nganh.md).

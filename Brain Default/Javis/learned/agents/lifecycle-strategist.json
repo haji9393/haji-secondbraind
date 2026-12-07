@@ -1,0 +1,34 @@
+{
+ "agent": {
+  "slug": "lifecycle-strategist"
+ },
+ "judge": {},
+ "kind": "agent",
+ "lessons": [
+  {
+   "created_at": 1796648882.8945658,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Lifecycle Growth - BNPL Philippines",
+   "source": "self",
+   "status": "active",
+   "text": "Trước khi đề xuất can thiệp, Lifecycle Lead phải tự kiểm cách đo, tính tác động ròng cho công ty và xác định rõ mình cùng từng đội chịu trách nhiệm ở bước nào."
+  },
+  {
+   "created_at": 1796649230.7292328,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Lifecycle Growth - BNPL Philippines",
+   "source": "self",
+   "status": "active",
+   "text": "Nhóm chỉ cung cấp thông tin và tham vấn, không có quyền thực hiện hay ngừng gửi, và tập trung rà rủi ro, phương án loại trừ, tiêu chí test mẫu và cách đọc kết quả trước khi khuyến nghị launch hoặc scale."
+  }
+ ],
+ "presentation": [],
+ "updated": "2026-12-07T13:18:07Z",
+ "version": 1
+}
