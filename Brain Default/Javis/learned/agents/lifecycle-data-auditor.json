@@ -26,9 +26,53 @@
    "source": "self",
    "status": "active",
    "text": "Trước khi dùng uplift từ test cũ, lấy ngày nhận user cuối cộng độ dài kỳ đo rồi so với ngày viết kết quả, để phát hiện số đọc khi chưa đủ kỳ."
+  },
+  {
+   "created_at": 1796736660.2901351,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Martech Expert",
+   "source": "self",
+   "status": "active",
+   "text": "Keep the outcome window and payout eligibility window independently editable so a longer measurement period does not silently change the offer economics."
+  },
+  {
+   "created_at": 1796737437.961764,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Martech Expert",
+   "source": "self",
+   "status": "active",
+   "text": "Compare raw, shared-group, and program-weighted channel rates on the same overlap to see whether the program mix explains a ranking reversal."
+  },
+  {
+   "created_at": 1796737712.401184,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Martech Expert",
+   "source": "self",
+   "status": "active",
+   "text": "Compare snapshot reach with delivery in a fixed window after entry before using snapshot reach to forecast enrollment or annual value."
+  },
+  {
+   "created_at": 1796739214.825396,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Martech Expert",
+   "source": "self",
+   "status": "active",
+   "text": "When margin is per loan and cashback is per customer, count distinct loans for margin and qualifying customers once for payout, and label any borrower-based proxy."
   }
  ],
  "presentation": [],
- "updated": "2026-12-08T01:44:28Z",
+ "updated": "2026-12-08T14:14:38Z",
  "version": 1
 }

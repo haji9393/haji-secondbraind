@@ -1,47 +1,45 @@
 # PayLa campaign brief: first loan for approved customers
 
-Draft v1, 8 December 2026. Advisory only, nothing has been sent.
+Final v3, 8 December 2026. Advisory only, nothing has been sent.
 
-I recommend testing a first-loan message with no incentive. Each 1-point lift is worth about PHP 7,200 in this audience, against PHP 2,300 for the runner-up, recent repeat borrowers, who may also still have an open balance.
+**Recommendation:** test a first-loan message with no incentive, but only if the test can fill within 4 months. First loan has the biggest audience today: 2,064 customers, against 648 recent repeat borrowers.
 
 **Objective and success metric**
-- Get more eligible approved customers to take a first loan. The one metric is the 30-day first-loan rate, message group minus holdout, from the loan ledger and counting everyone assigned.
+- Get more eligible approved customers to take a first loan. The one metric is the 30-day first-loan rate, message group minus holdout, counting everyone assigned.
 
-**Audience and baseline**
-- About 2,064 customers are approved, have no earlier loan on record, aren't flagged delinquent or opted out, and had a message delivered in the last 60 days.
-- The baseline is 10.87% (196 of 1,803 similar customers from 1 November). They were getting other campaigns, so it isn't a no-message rate.
+**Audience**
+- 2,064 customers are approved, have no loan on record, aren't flagged delinquent or opted out, and had a message delivered in the last 60 days.
+- Baseline: 10.87% of similar customers borrowed within 30 days (196 of 1,803), and 15.32% of new approvals (455 of 2,970). Other campaigns were running, so neither is a no-message rate.
 
-**Message and offer**
-- "You're approved. See the total cost and every due date before you decide." Leading with cost is a hypothesis: the data doesn't say why people haven't borrowed, and `activation_q4` already reached 1,258 of them.
-- No cashback or limit increase. A PHP 300 cashback needs a 65-point lift to break even.
+**Message**
+- "You're approved. See the total cost and every due date before you decide." This angle is untested.
+- No cashback. PHP 300 paid on loans within 7 days needs about a 19-point lift to break even, assuming all the extra loans come in those 7 days.
 
 **Channels and timing**
-- Send on day 0, then on day 10 if they haven't borrowed (past borrowers took a median of 14 to 15 days). Use one consented channel each: in-app or push, then email, Viber, SMS.
-- Start mid-January 2027 at the earliest, after all sign-offs.
+- Send on day 0, then day 10 if they haven't borrowed. Use push or in-app first, then email. Viber or SMS is only for the 96 customers with no cheaper channel on record.
+- Start mid-January 2027 at the earliest, before any activation SMS test on the same customers.
 
-**Holdout and decision rule**
-- Randomize 50/50 within engagement level and time since approval, using a dated snapshot. Pause other promotions for both groups for each customer's 30 days.
-- Plan for 2,440 per group to detect a 3-point lift (80% power, 5% two-sided). Today's audience gives 1,032 per group, so add new approvals for about 4 months (assumes 711 reachable a month, scaled from November).
-- Read once, 30 days after the last customer joins. Scale if the 95% interval is entirely above 0 and the credit and opt-out limits hold. Stop if its upper end is below +3 points or a limit is breached. Otherwise don't scale; redesign the message.
-- The 3 points is a planning assumption, not a forecast. Across 2,064 customers it is worth about PHP 21,500 at an assumed PHP 350 margin per loan, before setup costs.
+**Holdout and how to read it**
+- Randomize 50/50, balanced by existing or new approval and by recent activity. The holdout gets neither message. Pause other promotions for both groups for 30 days. The winback test had uneven activity and controls who got other campaigns.
+- A 3-point lift needs 2,440 per group (80% power, 5% two-sided, 15.32% baseline). Today's 1,032 per group could only reliably detect 4 to 5 points.
+- Stop at any time if a credit, complaint or opt-out limit is breached. Otherwise read once, 30 days after the last customer joins:
+  1. **Scale** if the whole 95% interval is above break-even and first repayments pass Risk's check. Sends alone need 0.02 points; Finance adds other costs before launch. Most first due dates (173 of 196) fell at or after the 30-day read, so scaling waits for them.
+  2. **Drop** if the interval doesn't clear break-even and its upper end is below 3 points.
+  3. **Inconclusive** otherwise, or if the test doesn't fill or the holdout is contaminated. Don't scale.
 
-**Responsible lending**
-- Recheck eligibility before each send. Exclude delinquent, hardship, fraud, blocked and open-complaint cases, and anyone failing Risk's affordability check.
-- Show total cost, fees, due dates and late charges before acceptance. No countdowns, "last chance" or guaranteed-approval wording.
-- Cap at 2 test messages in 30 days. Stop on a loan, opt-out or hardship signal. Before scaling, check first repayments against Risk's limit.
+**Is it worth the time?**
 
-**Data**
-- Use only consented channels and the fields the test needs, with no credit details in message previews. Loans dated after 8 December are left out until Data explains them.
+| New customers reachable each month | Time to result | Yearly value at +3 points |
+|---|---|---|
+| 711 (projected) | 5 months | about PHP 89,000 |
+| 300 (November, message delivered by day 7) | over 10 months | about PHP 38,000 |
 
-**Confirmations before go-live**
+- Start only if eligible customers at launch plus 4 months of new ones reach 4,880. At 711 a month that passes by just 28. At 300 it fails, and recent repeat is worth more (about PHP 45,000 a year), if those customers have paid off their loans.
 
-| Owner | Must confirm |
-|---|---|
-| Data | Later-dated loans, time zone, loan history, dated engagement field |
-| Risk | Eligibility, affordability, late-payment limit |
-| Finance | Margin per first loan, whether 3 points is worth it |
-| CRM Ops | Live consent, opt-out limit, promotion pause, holdout suppression |
-| Legal/Compliance | Written approval under Philippine lending, consumer and privacy law (including RA 3765, RA 11765, RA 10173) and company policy |
-| Haji | Final go or no-go |
+**Guardrails**
+- **Lending:** recheck eligibility before each send. Exclude delinquent, hardship, fraud, blocked and open-complaint cases, and anyone failing Risk's affordability check. Show total cost, due dates and late charges before acceptance. No false urgency or guaranteed approval.
+- **Contact and data:** consented channels only, 2 messages at most, ending on a loan, opt-out or hardship signal. No credit details in previews. Loans dated after 8 December (Manila time) are left out until Data explains them.
 
-Source: `payla-opportunity.md` and `payla-opportunity.py`. SQLite matched the audience and baseline counts on the same cleaned data. The Auditor's recheck of this brief is pending.
+**Sign-offs before launch:** Data (monthly reach, later-dated loans), Risk (eligibility, credit limits, repayment window), Finance (break-even), CRM Ops (consent, complaint and opt-out limits, pause), Legal (Philippine lending, consumer and privacy rules, in writing), Haji (4-month limit, scale rule, go or no-go).
+
+**What was checked:** customer counts, baselines and send costs match in Python and [SQLite](payla-brief-check.sql). The Auditor ran both; no second person has checked them. Still assumptions: the 3-point lift, 711 a month, and one extra loan per extra borrower. The PHP 350 margin per loan is given. [Full check](payla-brief-check.md)

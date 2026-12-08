@@ -70,9 +70,64 @@
    "source": "self",
    "status": "active",
    "text": "Khi chọn cơ hội lifecycle, đặt giá trị tiền của mức tăng cần phát hiện cạnh thời gian gom đủ mẫu, vì cơ hội lớn nhất vẫn có thể quá nhỏ để đáng chạy test."
+  },
+  {
+   "created_at": 1796737792.374609,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Martech Expert",
+   "source": "self",
+   "status": "active",
+   "text": "Trước khi chốt brief test, kiểm các test khác nhóm đang đề xuất có dùng chung tệp khách không và ghi rõ thứ tự chạy."
+  },
+  {
+   "created_at": 1796738250.782177,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Martech Expert",
+   "source": "self",
+   "status": "active",
+   "text": "Khi nhóm đối chứng bị nhiễu, tính tỷ lệ vay của đối chứng mà tại đó ưu đãi hòa vốn để biết kết luận nào vẫn đứng vững và kết luận nào phải test lại."
+  },
+  {
+   "created_at": 1796738250.784947,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Martech Expert",
+   "source": "self",
+   "status": "active",
+   "text": "Trước khi viết lời nói giải thích nguyên nhân một chênh lệch, chia số lỗi cho mẫu số từng nhóm, vì số tuyệt đối lớn hơn có thể chỉ do nhóm đông hơn."
+  },
+  {
+   "created_at": 1796738349.43436,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Martech Expert",
+   "source": "self",
+   "status": "active",
+   "text": "Khi đặt điều kiện khởi động cho một test, ghi luôn điều kiện đó đạt với biên dư bao nhiêu khách, vì đạt sát ngưỡng thì chỉ cần tệp hụt nhẹ là phải dừng."
+  },
+  {
+   "created_at": 1796738625.051115,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Martech Expert",
+   "source": "self",
+   "status": "active",
+   "text": "Trước khi chốt lời nói cho buổi phỏng vấn, đối chiếu từng con số trong câu nói với output script mới nhất, vì số làm tròn từ bản kiểm cũ dễ bị lệch."
   }
  ],
  "presentation": [],
- "updated": "2026-12-08T04:24:29Z",
+ "updated": "2026-12-08T14:04:38Z",
  "version": 1
 }
