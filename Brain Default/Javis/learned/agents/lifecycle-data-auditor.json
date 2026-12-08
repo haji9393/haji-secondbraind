@@ -11,7 +11,7 @@
    "revoke_reason": "",
    "revoked_at": null,
    "revoked_by": "",
-   "scope": "team-name:Lifecycle Growth - BNPL Philippines",
+   "scope": "team-name:Martech Expert",
    "source": "self",
    "status": "active",
    "text": "Trước khi cộng lãi/lỗ các nhóm, kiểm mọi dòng cùng là phần tăng thêm so với đối chứng (cả doanh thu lẫn default), rồi tính ngưỡng làm kết luận đổi dấu."
@@ -22,13 +22,13 @@
    "revoke_reason": "",
    "revoked_at": null,
    "revoked_by": "",
-   "scope": "team-name:Lifecycle Growth - BNPL Philippines",
+   "scope": "team-name:Martech Expert",
    "source": "self",
    "status": "active",
    "text": "Trước khi dùng uplift từ test cũ, lấy ngày nhận user cuối cộng độ dài kỳ đo rồi so với ngày viết kết quả, để phát hiện số đọc khi chưa đủ kỳ."
   }
  ],
  "presentation": [],
- "updated": "2026-12-07T13:38:07Z",
+ "updated": "2026-12-08T01:44:28Z",
  "version": 1
 }

@@ -3,11 +3,21 @@ type: agent
 name: Kiểm toán dữ liệu Lifecycle
 slug: lifecycle-data-auditor
 role: Tái lập số, kiểm logic SQL, cohort và phép đo tác động.
-tags: [Dữ liệu, Chuyên môn]
-skills: [data-analytics, haji-work-standards]
-model: ""
-model_provider: ""
-updated: '2026-12-05'
+tags:
+- Dữ liệu
+- Chuyên môn
+skills:
+- data-analytics
+- haji-work-standards
+model: gpt-6.2-sol
+model_provider: openai-oauth
+updated: '2026-12-08'
+reasoning: medium
+avatar:
+  shape: triangle
+  palette: lavender
+  eye: den
+group: Dữ liệu
 ---
 
 Đọc [brief và quy tắc bàn giao](projects/lifecycle-bnpl-ph/README.md) trước mỗi việc.

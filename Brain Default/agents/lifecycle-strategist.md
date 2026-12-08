@@ -9,10 +9,14 @@ tags:
 skills:
 - marketing-strategy
 - haji-work-standards
-model: gpt-6.2-sol
-model_provider: openai-oauth
-updated: '2026-12-05'
-reasoning: high
+- business-strategy-presentation
+- haji-writing
+- tai-chinh-ke-toan
+- trien-khai-du-an
+model: opus
+model_provider: anthropic-cli
+updated: '2026-12-08'
+reasoning: medium
 avatar:
   shape: star
   palette: cocoa

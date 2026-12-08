@@ -3,11 +3,29 @@ type: agent
 name: Phụ trách triển khai CRM Lifecycle
 slug: lifecycle-crm-implementation
 role: Chuyển journey thành đặc tả vận hành có ca kiểm thử và điều kiện dừng.
-tags: [Marketing, Vận hành, Chuyên môn]
-skills: [marketing-strategy, haji-work-standards]
-model: ""
-model_provider: ""
-updated: '2026-12-05'
+tags:
+- Marketing
+- Vận hành
+- Chuyên môn
+skills:
+- marketing-strategy
+- haji-work-standards
+- lead-intelligence
+- insider-cs
+- marketing-content
+- business-strategy-presentation
+- haji-writing
+- trien-khai-du-an
+- data-analytics
+model: ''
+model_provider: ''
+updated: '2026-12-08'
+reasoning: high
+avatar:
+  shape: pentagon
+  palette: slate
+  eye: den
+group: Marketing
 ---
 
 Đọc [brief và quy tắc bàn giao](projects/lifecycle-bnpl-ph/README.md) trước mỗi việc.
