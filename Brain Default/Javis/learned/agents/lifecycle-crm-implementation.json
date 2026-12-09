@@ -37,9 +37,20 @@
    "source": "self",
    "status": "active",
    "text": "Với đề chiến lược đa kênh, chỉ số chia theo kênh chỉ đo được khi chi nhánh và tổng đài ghi mỗi lần liên hệ vào hồ sơ chung, nên phải đưa việc ghi nhận này vào lộ trình và KPI ngay từ đầu."
+  },
+  {
+   "created_at": 1796828687.697244,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Martech Expert",
+   "source": "self",
+   "status": "active",
+   "text": "Khi chủ bảo bỏ quy trình nội bộ, viết các điều kiện vận hành thành năng lực của hệ thống (màn hình nhân viên đọc cùng mã ưu đãi), không viết thành quy định cho người làm."
   }
  ],
  "presentation": [],
- "updated": "2026-12-09T14:09:34Z",
+ "updated": "2026-12-09T15:09:34Z",
  "version": 1
 }

@@ -147,9 +147,64 @@
    "source": "self",
    "status": "active",
    "text": "Với đề case không kèm dữ liệu, đặt giả thuyết nguyên nhân gốc cạnh một giả thuyết cạnh tranh và nêu phép kiểm nhỏ nhất ngay đầu bản chiến lược, để bài không khẳng định nguyên nhân mà đề không chứng minh."
+  },
+  {
+   "created_at": 1796828792.618651,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Martech Expert",
+   "source": "self",
+   "status": "active",
+   "text": "Khi ghép slide từ nhiều file của đồng đội, gom mọi con số giả định vào một slide phụ lục rồi đối chiếu chéo từng số giữa các slide trước khi giao, vì mỗi file con dễ ghi lệch một ngưỡng."
+  },
+  {
+   "created_at": 1796828931.9412491,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Martech Expert",
+   "source": "self",
+   "status": "active",
+   "text": "Khi ghép kế hoạch theo mốc, đối chiếu độ dài từng giai đoạn với thời điểm đọc kết quả ghi trong mốc, vì một bản chạy thử 4 tháng không thể có kết quả đọc sau 6 tháng."
+  },
+  {
+   "created_at": 1796829101.274498,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Martech Expert",
+   "source": "self",
+   "status": "active",
+   "text": "Khi được duyệt một lệnh sửa file, đọc lại file trước khi chạy, vì bản sửa có thể đã có từ lượt trước và lệnh sẽ báo lỗi."
+  },
+  {
+   "created_at": 1796829265.582743,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Martech Expert",
+   "source": "self",
+   "status": "active",
+   "text": "Khi tổng hợp, nếu Kiểm toán vừa ghi phát hiện mà lượt này chỉ trả lời bằng chữ, báo rõ là slide chưa sửa theo các phát hiện đó và xin một lượt Làm, đừng tóm tắt nội dung phát hiện mà mình chưa đọc."
+  },
+  {
+   "created_at": 1796830287.163177,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Martech Expert",
+   "source": "self",
+   "status": "active",
+   "text": "Khi chủ duyệt một yêu cầu \"giao lượt Làm\" mà lượt kế tiếp vẫn chỉ có chữ, nói thẳng là chưa sửa và chỉ đúng tên việc cần giao, đừng nhắc lại toàn bộ bản tổng hợp cũ."
   }
  ],
  "presentation": [],
- "updated": "2026-12-09T13:59:34Z",
+ "updated": "2026-12-09T15:39:35Z",
  "version": 1
 }
