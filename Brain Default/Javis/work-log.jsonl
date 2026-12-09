@@ -2,3 +2,4 @@
 {"ts": 1795770026.9, "kind": "reminder", "ref": "r_9604f77b46", "title": "Galaxy Joy (SkyJoy) - Kiểm tra kết quả từ HR", "status": "ok", "seconds": 0.0, "mode": "notify"}
 {"ts": 1796094183.8, "kind": "reminder", "ref": "r_d7e24c8c2f", "title": "NAB - Kiểm tra kết quả chọn vòng 1", "status": "ok", "seconds": 0.0, "mode": "notify"}
 {"ts": 1796180747.6, "kind": "reminder", "ref": "r_b20fe0e8a2", "title": "Billease - Kiểm tra kết quả bài đánh giá", "status": "ok", "seconds": 0.2, "mode": "notify"}
+{"ts": 1796785299.1, "kind": "reminder", "ref": "r_23b3d7164e", "title": "Masterise - Hỏi tiến độ sau 2 tuần", "status": "ok", "seconds": 0.1, "mode": "notify"}

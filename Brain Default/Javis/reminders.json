@@ -54,16 +54,17 @@
       "cron": "",
       "script": "",
       "label": "Masterise - Hỏi tiến độ sau 2 tuần",
-      "status": "pending",
+      "status": "done",
       "muc_quyen": "full",
       "remember_last": false,
       "speak": false,
       "call": false,
       "created_by": "javis_schedule",
       "created_at": 1795677756.0166452,
-      "fired_at": 0.0,
+      "fired_at": 1796785299.129266,
       "result": "",
-      "error": ""
+      "error": "",
+      "last_slot": 1796785200.0
     },
     {
       "id": "r_9604f77b46",
@@ -131,5 +132,5 @@
       "error": ""
     }
   ],
-  "updated": 1796198139.6610298
+  "updated": 1796785299.129277
 }
