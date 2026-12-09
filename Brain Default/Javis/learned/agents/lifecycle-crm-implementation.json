@@ -15,9 +15,31 @@
    "source": "self",
    "status": "active",
    "text": "Vai của nhóm là tham vấn: trước launch đưa bảng rủi ro kèm phương án loại trừ, tiêu chí test mẫu và cách đọc kết quả để Haji quyết, không đề xuất quyền chặn hay dừng gửi."
+  },
+  {
+   "created_at": 1796823649.4628532,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Martech Expert",
+   "source": "self",
+   "status": "active",
+   "text": "Khi chủ chê bài \"quá cục bộ\", phần triển khai phải đi từ quản trị và KPI liên phòng ban, rồi dữ liệu, rồi hệ thống chọn tin, thay vì đi từ journey hay chiến dịch."
+  },
+  {
+   "created_at": 1796824787.351769,
+   "kind": "method",
+   "revoke_reason": "",
+   "revoked_at": null,
+   "revoked_by": "",
+   "scope": "team-name:Martech Expert",
+   "source": "self",
+   "status": "active",
+   "text": "Với đề chiến lược đa kênh, chỉ số chia theo kênh chỉ đo được khi chi nhánh và tổng đài ghi mỗi lần liên hệ vào hồ sơ chung, nên phải đưa việc ghi nhận này vào lộ trình và KPI ngay từ đầu."
   }
  ],
  "presentation": [],
- "updated": "2026-12-08T01:44:28Z",
+ "updated": "2026-12-09T14:09:34Z",
  "version": 1
 }
